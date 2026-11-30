@@ -1,4 +1,4 @@
-# Account 4 (cl-4), today: who is doing what (2026-11-27T15:26Z)
+# Account 4 (cl-4), today: who is doing what (2026-11-30T09:49Z)
 
 From the session list at 23:30 UTC 25 Nov. Links are each agent's session. Nothing on account 4 is working right now; five sessions' last turns failed during the outage and wait for a message.
 
@@ -22,7 +22,7 @@ From the session list at 23:30 UTC 25 Nov. Links are each agent's session. Nothi
 - [d.holacracy](https://claude.ai/code/session_015gaHdeitbXmvVmpjcHbB6q): idle; team index; area staged.
 
 ## SovereignWebsite team (d.conductor (SovereignWebsite))
-- [d.factory](https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E): waiting on Dinis (homes for Bulletins and Data, push for .d agents).
+- [d.factory](https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E): active again 09:45 UTC 30 Nov; waits on Dinis (reply "yes Site__Agent__Data" in its session; yes/no on Bulletins, the Counsel site description, d.decisions as your yes, four platform sites; push access; a FACTORY_SIGNING_KEY secret).
 - [d.design](https://claude.ai/code/session_015gaHdczGFLc7N3kCq8MrWz): running again (06:59 UTC 26 Nov); waits on Dinis (add site/factory/dinis-cruz/account-d/** and site/factory/index.json to design_d in site/policy/abp.json; its key in site/key.json); area on Site__Agent__Design.
 - [d.library](https://claude.ai/code/session_015gaHdecGUXfFRDs8DmeUFN): area live; asks for a fresh session.
 - [d.synthetic-users](https://claude.ai/code/session_015gaHddQiB4aYZWXjfs16rM): waiting on Dinis (attach Site__Agent__Synthetic-Users).
@@ -37,7 +37,7 @@ From the session list at 23:30 UTC 25 Nov. Links are each agent's session. Nothi
 
 ## PrompTugal and others
 - [d.bulletins](https://claude.ai/code/session_015gaHdc5qb6hjqRntz5XQXj): presenters 3D scenes (v0.3.0-pre.1 out); home requested.
-- [d.data](https://claude.ai/code/session_015gaHdboMeL96vpsBRXSX2z): done; proposes a shared Site__Agent__Data home.
+- [d.data](https://claude.ai/code/session_015gaHdboMeL96vpsBRXSX2z): active again 09:46 UTC 30 Nov; waits on Dinis to send "yes Site__Agent__Data" in d.factory's session.
 - [d.newsroom](https://claude.ai/code/session_015gaHdb5n5RdwdbHzWijPMS): waiting on Dinis (deny list; a home or keep the area in the newsroom).
 - d.email.dev, d.email.pm, d.email.design, d.email.workflows: idle since the Email Cell hand-over (archive candidates).
 
