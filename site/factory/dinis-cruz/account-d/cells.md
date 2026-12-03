@@ -1,0 +1,54 @@
+# Account 4 (cl-4): cells
+
+Kept by cl-4.maestro. Account 4 keeps only the sessions its cells need (conductor mode), plus the maestro. Each cell's conductor runs the cell; the maestro keeps this list and starts sessions.
+
+## The rule (Dinis, 3 Dec 2026)
+
+- When Dinis asks an account to work on a project, that project's cell is added to the account.
+- When an agent starts, it has push access to every repository its work needs: its own `__Agent__` repository, the repositories it works on (for example Site__Tool__CRM, Site__Tool__Google__Gmail) and the cell repository it is part of (`AgileCell__*` or `AgentiCCells__Cell__*`), since that is where the cell's work is captured.
+- Each agent attaches and clones those repositories itself (add_repo, access push) and continues from the state there. Setup is never a yes/no ask for Dinis (12:37 UTC 3 Dec). A refusal goes, word for word, to the maestro.
+- Sessions started from cl-4.maestro's session can attach their repositories; sessions started elsewhere were refused by the auto-mode check (3 Dec), so the maestro starts account 4's sessions.
+
+## Cells
+
+### CRM
+Moving from account 1 (cl-1.*). Team vault m330f3fd.
+Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home), AgentiCCells/AgentiCCells__Cell__Email (cell: the CRM's source, branch work/crm.dev.a).
+
+| Agent | Session | Own agent repository |
+|---|---|---|
+| cl-4.conductor.crm | https://claude.ai/code/session_015gaHdbCdadytR9EjE8f6TB | Site__Agent__Conductor |
+| cl-4.crm.keeper | https://claude.ai/code/session_015gaHdb5eeTAw35BUD3cEJg | Site__Tool__CRM (keeper) |
+| cl-4.crm.pm | https://claude.ai/code/session_015gaHdcgomdrixDZEQ3t8JT | Site__Agent__CRM |
+| cl-4.crm.admin-dev | https://claude.ai/code/session_015gaHda3eoqgV2rzjyQEcRa | Site__Agent__Dev |
+
+Superseded 3 Dec (wind down once successors are up): the four sessions started from "CRM team account handover cl-4" and that session itself.
+
+### Gmail
+Repositories: Site__Tool__Google__Gmail (gmail.google.sovereignweb.site), AgentiCCells/AgentiCCells__Cell__Email (cell: the Gmail engine).
+
+| Agent | Session | Own agent repository |
+|---|---|---|
+| cl-4.gmail | https://claude.ai/code/session_015gaHde8XcU6CJdEckf8xFH | Site__Agent__Mail (to confirm) |
+
+### AWS
+Named by Dinis as an account 4 focus (3 Dec). No cell yet: repository Site__Agent__AWS exists; roster waits on Dinis.
+
+### Decisions (serves all cells on account 4)
+
+| Agent | Session | Own agent repository |
+|---|---|---|
+| cl-4.decisions | https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q | Site__Agent__Decisions (also Site__Agent__Decisions-CRM) |
+| cl-4.security | https://claude.ai/code/session_015gaHdc7Q6Wq6vkCSkckysY | Site__Agent__Security |
+| cl-4.counsel | https://claude.ai/code/session_015gaHda71UMJjMhSxMcTB1d | Site__Agent__Counsel |
+| cl-4.sherpa | https://claude.ai/code/session_015gaHdbMTu4qJYrDzF3H3fD | Site__Agent__Sherpa |
+
+### Maestro
+
+| Agent | Session | Repositories |
+|---|---|---|
+| cl-4.maestro | https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo | Site__Agent__Maestro__Claude__4 (home), Site__Agent__Maestro (main) |
+
+## Everything else
+
+Every other account 4 session is outside these cells and is wound down, once Dinis confirms which (if any) the cells still need. The list is in [now.md](now.md) and today.md.

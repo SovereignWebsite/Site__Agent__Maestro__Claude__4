@@ -1,5 +1,6 @@
-# cl-4.maestro: now (2026-12-03T12:39Z)
+# cl-4.maestro: now (2026-12-03T12:48Z)
 
+- **Cells (Dinis, 3 Dec):** conductor mode confirmed; account 4 keeps only the sessions its cells need. Each agent starts with push to its __Agent__ repository, its work repositories and its cell repository. Cells and rosters: [cells.md](cells.md). CRM roles restarted from my session (~12:48 UTC) at Dinis's word.
 - **Onboarding rule (Dinis, 12:37 UTC 3 Dec):** "each agent here needs to be cloning the main repos for that agent and continuing from there". Setup steps (attach and clone your repositories, key, area) are the agent's own work, not yes/no asks for Dinis. Passed to all ten new cl-4 sessions and to b.maestro (vault). Account 4 is one of Dinis's main accounts, so I also work from Site__Agent__Maestro (cloned at /home/user/site__agent__maestro, attached with push).
 - **Started 3 Dec for cl-4.decisions:** cl-4.security (session_015gaHdc7Q6Wq6vkCSkckysY), cl-4.counsel (session_015gaHda71UMJjMhSxMcTB1d), cl-4.sherpa (session_015gaHdbMTu4qJYrDzF3H3fD).
 - **Focus (Dinis, 3 Dec):** account 4 now works on specific SovereignWebsite work: CRM, AWS and Gmail.
