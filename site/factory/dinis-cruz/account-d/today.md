@@ -1,8 +1,9 @@
-# Account 4 (cl-4), today: who is doing what (2026-11-30T09:49Z)
+# Account 4 (cl-4), today: who is doing what (2026-12-03T12:30Z)
 
 From the session list at 23:30 UTC 25 Nov. Links are each agent's session. Nothing on account 4 is working right now; five sessions' last turns failed during the outage and wait for a message.
 
 ## Leads
+- [cl-4.gmail](https://claude.ai/code/session_015gaHde8XcU6CJdEckf8xFH): new 3 Dec; Site__Tool__Google__Gmail (gmail.google.sovereignweb.site); setting up its area.
 - [cl-4.maestro (d.maestro)](https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo): new session from 23:34 UTC 25 Nov (the old one, session_015gaHdbdtdAPC4v2AstRS8T, waits on Dinis to archive); this page, the home, relays.
 - [d.helm](https://claude.ai/code/session_015gaHdbUFC93JvpTQHrx8WV): idle; central circle; area staged in PrompTugal (home push refused).
 - [d.conductor (SovereignWebsite)](https://claude.ai/code/session_015gaHdbX954ByXJf8LH5FLL): waiting on Dinis (d.design's policy line; A3 retire f0af2f6).

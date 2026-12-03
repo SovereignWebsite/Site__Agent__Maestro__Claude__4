@@ -19,11 +19,11 @@
       "fingerprint": "sha256:01166b9eb874bad5",
       "signing_fingerprint": "sha256:f8a96c3f0ff18d8c",
       "where": "PrompTugal__News__Website board/keys.json",
-      "note": "old session key; maestro.d-account-d-2 not yet published (PrompTugal add_repo refused in this session)"
+      "note": "old session key; not renewed: PrompTugal__News__Website is now only for the PrompTugal news (Dinis, 3 Dec)"
     }
   },
   "state": "active",
-  "wake": "hourly at :48 UTC (trig_01B1McHR29EHcJsNGoCk5TMz); the only scheduled wake on account 4 (Dinis, ~23:50 UTC 26 Nov)",
+  "wake": "hourly at :48 UTC (trig_01B1McHR29EHcJsNGoCk5TMz); the only scheduled wake on account 4 (Dinis, ~23:50 UTC 26 Nov); PrompTugal steps removed (Dinis, 3 Dec)",
   "context_tokens": 60000,
   "waiting_on": [
     {
@@ -52,16 +52,15 @@
       "since": "2026-11-24T15:55Z"
     },
     {
-      "what": "add_repo with push for PrompTugal/PrompTugal__News__Website (refused by the auto-mode check in this session); blocks the PrompTugal key, the sealed inbox and from-d.md",
+      "what": "Site__Agent__CRM (push) on the cl-4 CRM sessions conductor.crm, crm.keeper, crm.admin-dev, and in the CRM start template",
       "who": "Dinis",
-      "since": "2026-11-25T23:33Z"
+      "since": "2026-12-03T12:30Z"
     }
   ],
   "channels": {
-    "log": "PrompTugal__News__Website board/team/maestros/from-d.md",
-    "vault": "maestros-channel (yk8ih8v1)",
-    "inbox": "PrompTugal__News__Website board/inboxes/maestro.d-account-d.json"
+    "log": "maestros-channel vault from-d.md (yk8ih8v1)",
+    "vault": "maestros-channel (yk8ih8v1); push with SG_SEND_ACCESS_KEY env var"
   },
-  "updated": "2026-11-26T23:53Z",
+  "updated": "2026-12-03T12:30Z",
   "previous_session": "https://claude.ai/code/session_015gaHdbdtdAPC4v2AstRS8T (handed over 25 Nov 23:34 UTC, offboarding case 1)"
 }

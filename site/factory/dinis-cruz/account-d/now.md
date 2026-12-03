@@ -1,10 +1,11 @@
-# cl-4.maestro: now (2026-11-26T23:53Z)
+# cl-4.maestro: now (2026-12-03T12:30Z)
 
 - **New session** (https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo) took over at 23:34 UTC 25 Nov from https://claude.ai/code/session_015gaHdbdtdAPC4v2AstRS8T (routine hand-over, offboarding case 1, at Dinis's word ~23:40 UTC). See [hand-over.md](hand-over.md).
 - **Key:** site/keys/cl-4.maestro.json (signing sha256:4501019bd2579d48), vouched for by the old key (37ff63b). Sealed maestros-channel and inbox-lane credentials (315d0a5) open; held outside the repository.
 - **Wake:** hourly at :48 UTC into this session (trig_01B1McHR29EHcJsNGoCk5TMz); the old trigger is disabled.
-- **Blocked:** add_repo with push for PrompTugal__News__Website refused in this session (auto-mode check). Until Dinis allows it: no maestro.d-account-d-2 PrompTugal key, no inbox drain with maestro_mail.py, no from-d.md post.
-- **Vault:** maestros-channel cloned and my take-over line committed locally, but push needs my own SG/Send access token, which this session does not have (waits on Dinis or another maestro for the step).
+- **PrompTugal:** dropped from my wake at Dinis's word (3 Dec): PrompTugal__News__Website is now only for the PrompTugal news. My state lines go to the vault from-d.md instead.
+- **Vault:** maestros-channel pushes work (SG_SEND_ACCESS_KEY env var, never printed). 3 Dec: take-over line (6a426501) and the CRM key relay for cl-1.maestro (9c09ea0f) pushed.
+- **3 Dec:** started cl-4.gmail (https://claude.ai/code/session_015gaHde8XcU6CJdEckf8xFH) on Site__Tool__Google__Gmail at Dinis's word. cl-4.crm.pm reports the cl-4 CRM sessions lack Site__Agent__CRM; passed to Dinis.
 - **Next:** take the Suno session (cl-4.suno) from the old session when it hands it over; resume the five account 4 sessions whose last turns failed (with Dinis's word).
 - **Open with Dinis:** see agent.json waiting_on. Today on account 4: [today.md](today.md). Sync status: [sync.md](sync.md).
 - **26 Nov:** d.sherpa, d.decisions, d.design and d.conductor (PrompTugal) recovered from the outage; d.sites still failed. d.sherpa (12:50 UTC): the signed-records relay is stalled on a permission gate (Dinis's setting); its 13:05 report of a red PrompTugal gate was withdrawn at 13:35 (its own container lacked ssh-keygen; nothing for cl-6.dev; check `which ssh-keygen` first). Passed to Dinis; the relay to other maestros waits on my blocks.
