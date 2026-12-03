@@ -1,8 +1,8 @@
-# Account 4 (cl-4), today: who is doing what (2026-12-03T12:32Z)
+# Account 4 (cl-4), today: who is doing what (2026-12-03T13:50Z)
 
 From the session list at 23:30 UTC 25 Nov. Links are each agent's session. Nothing on account 4 is working right now; five sessions' last turns failed during the outage and wait for a message.
 
-Focus from 3 Dec: CRM, AWS and Gmail.
+Focus from 3 Dec: CRM, AWS and Gmail. **The live roster is cells.md** (this page below is the 25 to 30 Nov picture; those sessions were archived on 3 Dec, see leavers-2026-12-03.md).
 
 ## Leads
 - [cl-4.decisions](https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q): new 3 Dec; Site__Agent__Decisions; setting up, then names the helper agents it needs.

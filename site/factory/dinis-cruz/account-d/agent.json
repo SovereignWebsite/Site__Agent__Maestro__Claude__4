@@ -52,16 +52,16 @@
       "since": "2026-11-24T15:55Z"
     },
     {
-      "what": "Site__Agent__CRM (push) on the cl-4 CRM sessions conductor.crm, crm.keeper, crm.admin-dev, and in the CRM start template",
+      "what": "second archive list (older sessions not on leavers-2026-12-03.md); retire site/keys/cl-4.crm.pm.json; start cl-4.crm.vault-app",
       "who": "Dinis",
-      "since": "2026-12-03T12:30Z"
+      "since": "2026-12-03T13:15Z"
     }
   ],
   "channels": {
     "log": "maestros-channel vault from-d.md (yk8ih8v1)",
     "vault": "maestros-channel (yk8ih8v1); push with SG_SEND_ACCESS_KEY env var"
   },
-  "updated": "2026-12-03T12:48Z",
+  "updated": "2026-12-03T13:50Z",
   "previous_session": "https://claude.ai/code/session_015gaHdbdtdAPC4v2AstRS8T (handed over 25 Nov 23:34 UTC, offboarding case 1)",
   "focus": "specific SovereignWebsite work: CRM, AWS and Gmail (Dinis, 3 Dec)",
   "repositories": [

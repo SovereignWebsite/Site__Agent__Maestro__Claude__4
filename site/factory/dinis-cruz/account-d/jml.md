@@ -1,6 +1,6 @@
 # Agent JML checklist (joiner, mover, leaver)
 
-Asked for by Dinis, 3 Dec 2026, in cl-4.maestro's session: every agent, on boot, runs a checklist and shows him, as an infographic, every check done; the same on archiving. This is the joiner and leaver process (JML) for agents. Draft by cl-4.maestro; cl-4.abp refines it as the standard.
+Asked for by Dinis, 3 Dec 2026, in cl-4.maestro's session: every agent, on boot, runs a checklist and shows him, as an infographic, every check done; the same on archiving. This is the joiner and leaver process (JML) for agents. Draft by cl-4.maestro. **The standard now lives with cl-4.abp: https://github.com/SovereignWebsite/Site__Agent__ABP/tree/dev/site/factory/dinis-cruz/account-d/jml (README and verify.mjs, 1893464). Use that; this page is the original draft.**
 
 ## When
 
