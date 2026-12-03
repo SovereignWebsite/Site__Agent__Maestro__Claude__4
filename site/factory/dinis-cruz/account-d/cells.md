@@ -6,7 +6,7 @@ Kept by cl-4.maestro. Account 4 keeps only the sessions its cells need (conducto
 
 - When Dinis asks an account to work on a project, that project's cell is added to the account.
 - When an agent starts, it has push access to every repository its work needs: its own `__Agent__` repository, the repositories it works on (for example Site__Tool__CRM, Site__Tool__Google__Gmail) and the cell repository it is part of (a SovereignWebsite `AgileCell__<Domain>__<Name>` repository, like AgileCell__Security__Cyber-Essentials), since that is where the cell's work is captured.
-- Not AgentiCCells/AgentiCCells__Cell__Email: no work happens on the AgentiCCells account at the moment (Dinis, ~12:56 UTC 3 Dec).
+- Not AgentiCCells/AgentiCCells__Cell__Email as a cell repository: no work happens on the AgentiCCells account at the moment (Dinis, ~12:56 UTC 3 Dec). It is open source, so agents may clone it read-only (plain git clone) for reference or code; changes go into SovereignWebsite repositories.
 - Each agent attaches and clones those repositories itself (add_repo, access push) and continues from the state there. Setup is never a yes/no ask for Dinis (12:37 UTC 3 Dec). A refusal goes, word for word, to the maestro.
 - Sessions started from cl-4.maestro's session can attach their repositories; sessions started elsewhere were refused by the auto-mode check (3 Dec), so the maestro starts account 4's sessions.
 
