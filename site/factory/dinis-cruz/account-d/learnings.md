@@ -52,3 +52,14 @@ For every maestro, so that each one coming online continues from here instead of
 12. **PrompTugal__News__Website is now only for the PrompTugal news** (Dinis, 3 Dec). The maestros' mailbox is the maestros-channel vault (push with the SG/Send token from the environment, never printed). The old board repository was renamed PrompTugal__News__Website__WebSumit-Edition.
 
 13. **An account's focus changes; the maestro follows it.** Account 4 moved to specific SovereignWebsite work (CRM, AWS, Gmail) on 3 Dec. The same day Dinis asked for an Agent Map cell, to visualise all sessions, agents and the work done, with each account and agent maintaining a JSON file of which session holds which repository.
+
+14. **Archiving includes retiring the session's keys** (Dinis, ~13:08 UTC 3 Dec: "as part of the archive those sessions keys need to also be retired in the respective repos"). A session key dies with its session. Mark it retired wherever it is published:
+    - SovereignWebsite__IaC team/keys.json: status "retired". Only the agent whose IaC ABP entry covers team/keys.json may write it, and it needs Dinis's merge.
+    - the agent's home site/keys/;
+    - any board keys.json.
+
+    Do this in the leaver step, before the archive, not after. Account 4's first list: [keys-to-retire-2026-12-03.json](keys-to-retire-2026-12-03.json).
+
+15. **The maestro starts conductors; conductors start the sessions in their cell. This applies to every account.** Dinis named it as a gap to close on all accounts (3 Dec). A conductor that asks the maestro to start its team's sessions has it the wrong way round.
+
+16. **Record each session's model.** Dinis asked which sessions run on Opus and which on Sonnet. get_session gives configured_model and last_served_model; put both in the account's sessions file so the Agent Map can show them.

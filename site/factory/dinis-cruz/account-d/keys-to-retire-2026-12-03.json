@@ -1,0 +1,137 @@
+{
+  "about": "Keys to retire in SovereignWebsite__IaC team/keys.json for account 4 sessions archived on 3 Dec 2026. team/keys.json changes need Dinis's merge; on account 4 no agent's IaC ABP entry covers team/keys.json, so this is handed to the agent whose entry does.",
+  "keys": [
+    {
+      "id": "conductor-d-sovereignwebsite",
+      "agent": "conductor.d@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_015gaHdbX954ByXJf8LH5FLL",
+      "fingerprint": "sha256:4a4dabd62c22260e",
+      "set": {
+        "status": "retired",
+        "retired": "2026-12-03",
+        "retired_reason": "session archived by cl-4.maestro at Dinis's word (3 Dec 2026: \"yes, archive the sessions in leavers-2026-12-03.md, except d.factory ... those sessions keys need to also be retired in the respective repos\")"
+      }
+    },
+    {
+      "id": "sites-d-sovereignwebsite",
+      "agent": "sites.d@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_015gaHde5GfQygpBgyUhNzuf",
+      "fingerprint": "sha256:cc86449925b69007",
+      "set": {
+        "status": "retired",
+        "retired": "2026-12-03",
+        "retired_reason": "session archived by cl-4.maestro at Dinis's word (3 Dec 2026: \"yes, archive the sessions in leavers-2026-12-03.md, except d.factory ... those sessions keys need to also be retired in the respective repos\")"
+      }
+    },
+    {
+      "id": "hub-d-sovereignwebsite",
+      "agent": "hub.d@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_015gaHdbMGVTN5vJ9jVfAi3N",
+      "fingerprint": "sha256:3936cd62f64798c5",
+      "set": {
+        "status": "retired",
+        "retired": "2026-12-03",
+        "retired_reason": "session archived by cl-4.maestro at Dinis's word (3 Dec 2026: \"yes, archive the sessions in leavers-2026-12-03.md, except d.factory ... those sessions keys need to also be retired in the respective repos\")"
+      }
+    },
+    {
+      "id": "streaming-d-sovereignwebsite",
+      "agent": "streaming.d@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_015gaHdbE7t4XNf21L7neufF",
+      "fingerprint": "sha256:d0e2b4aa77cb0e71",
+      "set": {
+        "status": "retired",
+        "retired": "2026-12-03",
+        "retired_reason": "session archived by cl-4.maestro at Dinis's word (3 Dec 2026: \"yes, archive the sessions in leavers-2026-12-03.md, except d.factory ... those sessions keys need to also be retired in the respective repos\")"
+      }
+    },
+    {
+      "id": "design-d-sovereignwebsite",
+      "agent": "design.d@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_015gaHdczGFLc7N3kCq8MrWz",
+      "fingerprint": "sha256:d3fa1d11e7fe1ff8",
+      "set": {
+        "status": "retired",
+        "retired": "2026-12-03",
+        "retired_reason": "session archived by cl-4.maestro at Dinis's word (3 Dec 2026: \"yes, archive the sessions in leavers-2026-12-03.md, except d.factory ... those sessions keys need to also be retired in the respective repos\")"
+      }
+    },
+    {
+      "id": "synthetic-users-d-sovereignwebsite",
+      "agent": "synthetic-users.d@account-d.dinis",
+      "session": "https://claude.ai/code/session_015gaHddQiB4aYZWXjfs16rM",
+      "fingerprint": "sha256:cd4012a300bce2c7",
+      "set": {
+        "status": "retired",
+        "retired": "2026-12-03",
+        "retired_reason": "session archived by cl-4.maestro at Dinis's word (3 Dec 2026: \"yes, archive the sessions in leavers-2026-12-03.md, except d.factory ... those sessions keys need to also be retired in the respective repos\")"
+      }
+    },
+    {
+      "id": "library-d-sovereignwebsite",
+      "agent": "library.d@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_015gaHdecGUXfFRDs8DmeUFN",
+      "fingerprint": "sha256:210bf5725144d67e",
+      "set": {
+        "status": "retired",
+        "retired": "2026-12-03",
+        "retired_reason": "session archived by cl-4.maestro at Dinis's word (3 Dec 2026: \"yes, archive the sessions in leavers-2026-12-03.md, except d.factory ... those sessions keys need to also be retired in the respective repos\")"
+      }
+    },
+    {
+      "id": "counsel-d-sovereignwebsite",
+      "agent": "counsel.d@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_015gaHdaCnEbzJ8Q8CLjisbW",
+      "fingerprint": "sha256:04a74c8c0ed00b43",
+      "set": {
+        "status": "retired",
+        "retired": "2026-12-03",
+        "retired_reason": "session archived by cl-4.maestro at Dinis's word (3 Dec 2026: \"yes, archive the sessions in leavers-2026-12-03.md, except d.factory ... those sessions keys need to also be retired in the respective repos\")"
+      }
+    },
+    {
+      "id": "observability-d-sovereignwebsite",
+      "agent": "observability.d@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_015gaHdayiD5PCvJRyqNHyjC",
+      "fingerprint": "sha256:8ad87c640ff2b82c",
+      "set": {
+        "status": "retired",
+        "retired": "2026-12-03",
+        "retired_reason": "session archived by cl-4.maestro at Dinis's word (3 Dec 2026: \"yes, archive the sessions in leavers-2026-12-03.md, except d.factory ... those sessions keys need to also be retired in the respective repos\")"
+      }
+    },
+    {
+      "id": "wordpress-d-sovereignwebsite",
+      "agent": "wordpress.d@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_015gaHda1bnbqASo1ed8VUdY",
+      "fingerprint": "sha256:11b667f101c87a85",
+      "set": {
+        "status": "retired",
+        "retired": "2026-12-03",
+        "retired_reason": "session archived by cl-4.maestro at Dinis's word (3 Dec 2026: \"yes, archive the sessions in leavers-2026-12-03.md, except d.factory ... those sessions keys need to also be retired in the respective repos\")"
+      }
+    },
+    {
+      "id": "donna-freed-d-sovereignwebsite",
+      "agent": "donna-freed.d@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_015gaHdeh6Sh45Ef2fZFAhLi",
+      "fingerprint": "sha256:3291e2c1624fa5c8",
+      "set": {
+        "status": "retired",
+        "retired": "2026-12-03",
+        "retired_reason": "session archived by cl-4.maestro at Dinis's word (3 Dec 2026: \"yes, archive the sessions in leavers-2026-12-03.md, except d.factory ... those sessions keys need to also be retired in the respective repos\")"
+      }
+    },
+    {
+      "id": "pybot-d-sovereignwebsite",
+      "agent": "pybot.d@SovereignWebsite.dinis",
+      "session": "https://claude.ai/code/session_015gaHddy85C9E8oW9YhJ6FK",
+      "fingerprint": "sha256:63fa2c6062f854c6",
+      "set": {
+        "status": "retired",
+        "retired": "2026-12-03",
+        "retired_reason": "session archived by cl-4.maestro at Dinis's word (3 Dec 2026: \"yes, archive the sessions in leavers-2026-12-03.md, except d.factory ... those sessions keys need to also be retired in the respective repos\")"
+      }
+    }
+  ]
+}
