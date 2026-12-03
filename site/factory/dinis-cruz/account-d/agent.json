@@ -61,7 +61,7 @@
     "log": "maestros-channel vault from-d.md (yk8ih8v1)",
     "vault": "maestros-channel (yk8ih8v1); push with SG_SEND_ACCESS_KEY env var"
   },
-  "updated": "2026-12-03T16:49Z",
+  "updated": "2026-12-03T17:49Z",
   "previous_session": "https://claude.ai/code/session_015gaHdbdtdAPC4v2AstRS8T (handed over 25 Nov 23:34 UTC, offboarding case 1)",
   "focus": "specific SovereignWebsite work: CRM, AWS and Gmail (Dinis, 3 Dec)",
   "repositories": [
