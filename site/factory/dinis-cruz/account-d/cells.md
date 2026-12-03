@@ -24,6 +24,13 @@ Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home)
 | cl-4.crm.admin-dev | https://claude.ai/code/session_015gaHda3eoqgV2rzjyQEcRa | Site__Agent__Dev |
 | cl-4.crm.design | https://claude.ai/code/session_015gaHddMTxhtQCp7pbqaG4v (started by cl-4.conductor.crm) | Site__Agent__Design |
 | cl-4.crm.onboarding | https://claude.ai/code/session_015gaHddBBaqDjAkKcxhZNTt (started by cl-4.conductor.crm) | Site__Agent__CRM |
+| cl-4.crm.llm | https://claude.ai/code/session_015gaHdaJoPUtyLcJn6kwZny (started by cl-4.conductor.crm, 13:08 UTC) | own role repository |
+| cl-4.crm.ontologist | https://claude.ai/code/session_015gaHdaud9jtrhkmgUyRoKe (started by cl-4.conductor.crm, 13:08 UTC) | own role repository |
+| cl-4.crm.historian | https://claude.ai/code/session_015gaHdeN7ghJ6fgY6fAmQq2 (started by cl-4.conductor.crm, 13:08 UTC) | own role repository |
+| cl-4.crm.sherpa | https://claude.ai/code/session_015gaHdaTjuf1KKnCTa63VCa (started by cl-4.conductor.crm, 13:08 UTC) | own role repository |
+| cl-4.crm.librarian | https://claude.ai/code/session_015gaHdd7PsomqeFD2WUS21J (started by cl-4.conductor.crm, 13:08 UTC) | own role repository |
+| cl-4.crm.qa | https://claude.ai/code/session_015gaHdanynzZn5crSvuCdxr (started by cl-4.conductor.crm, 13:08 UTC) | own role repository |
+| cl-4.crm.vault-app | not started: create_session refused in the conductor's session ("[Undermining Oversight]") | |
 
 Superseded 3 Dec and archived: the four sessions started from "CRM team account handover cl-4" and that session itself.
 
