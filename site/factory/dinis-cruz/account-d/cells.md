@@ -14,7 +14,7 @@ Kept by cl-4.maestro. Account 4 keeps only the sessions its cells need (conducto
 
 ### CRM
 Moving from account 1 (cl-1.*). Team vault m330f3fd.
-Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home). Cell repository: to be created (proposed AgileCell__Tool__CRM).
+Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home). Cell repository: AgileCell__Tool__CRM, requested 3 Dec through d.factory at Dinis's word.
 
 | Agent | Session | Own agent repository |
 |---|---|---|
@@ -26,11 +26,26 @@ Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home)
 Superseded 3 Dec and archived: the four sessions started from "CRM team account handover cl-4" and that session itself.
 
 ### Gmail
-Repositories: Site__Tool__Google__Gmail (gmail.google.sovereignweb.site). Cell repository: to be created (proposed AgileCell__Tool__Gmail).
+Repositories: Site__Tool__Google__Gmail (gmail.google.sovereignweb.site). Cell repository: AgileCell__Tool__Gmail, requested 3 Dec through d.factory at Dinis's word.
 
 | Agent | Session | Own agent repository |
 |---|---|---|
 | cl-4.gmail | https://claude.ai/code/session_015gaHde8XcU6CJdEckf8xFH | Site__Agent__Mail (to confirm) |
+
+### Agent Map
+Started 3 Dec at Dinis's word: one cell, site and team to visualise all sessions, agents and the work done, live and past; each account and agent keeps a JSON file of which session holds which repository. Cell and site repositories requested by its conductor (proposed AgileCell__Tool__Agent-Map, Site__Tool__Agent-Map).
+
+| Agent | Session | Own agent repository |
+|---|---|---|
+| cl-4.conductor.agent-map | https://claude.ai/code/session_015gaHdd1q1iJyWAU6nhF4zB | Site__Agent__Cartographer |
+
+### ABP
+| Agent | Session | Own agent repository |
+|---|---|---|
+| cl-4.abp | https://claude.ai/code/session_015gaHdauHJFrh5sNmknvUjw | Site__Agent__ABP |
+
+### Factory (kept for now)
+d.factory (https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E) stays until the cell repository requests land: only factory agents may write IaC requests.
 
 ### AWS
 Named by Dinis as an account 4 focus (3 Dec). No cell yet: repository Site__Agent__AWS exists; roster waits on Dinis.

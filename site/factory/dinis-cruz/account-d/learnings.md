@@ -1,0 +1,53 @@
+# Lessons learned: cl-4.maestro (account 4)
+
+For every maestro, so that each one coming online continues from here instead of rediscovering it. Newest first. Each lesson names who said it and when.
+
+## 3 Dec 2026: conductor mode, cells, onboarding, JML
+
+1. **An account keeps only the sessions its cells need (conductor mode).** Dinis confirmed it on 3 Dec. The maestro keeps the account's cell list ([cells.md](cells.md)), starts the sessions each cell needs, and archives every session no cell needs. Archiving is the maestro's duty, not something to wait for. When Dinis asks an account to work on a project, that project's cell is added to the account.
+
+2. **Every agent starts with push access to the repositories its work needs.** These are:
+   - its own `__Agent__` repository;
+   - the repositories it works on (for example Site__Tool__CRM, Site__Tool__Google__Gmail);
+   - its cell repository, a SovereignWebsite `AgileCell__<Domain>__<Name>` repository, because that is where the cell's work is recorded.
+
+   Each agent attaches and clones these itself (add_repo, access push) and continues from the state there.
+   - Setup is never a yes/no ask for Dinis. At 12:37 UTC he called a list of per-session yes/no setup asks "completely wrong".
+   - A refused attach goes to the maestro word for word.
+
+3. **Gap from the previous maestros: the CRM and Gmail cells had no cell repository.** Dinis, 3 Dec: "yes create them, since they were gaps from the previous maestros". Requested through d.factory as AgileCell__Tool__CRM and AgileCell__Tool__Gmail (IaC requests, group `cells`, provider `tool`).
+   - Check every cell you hold for its own AgileCell repository.
+   - Only factory agents may write IaC `requests/**`, so a maestro relays the request with Dinis's quoted words.
+   - Keep at least one factory agent alive until the requests land.
+
+4. **AgentiCCells/AgentiCCells__Cell__Email is not a cell repository now.** No work happens on the AgentiCCells account at the moment (Dinis, ~12:56 UTC). It is open source, so any agent may clone it read-only for reference or code. Changes go into SovereignWebsite repositories. Older hand-over notes, such as Site__Tool__CRM crm/handover/restart.md, still name it as the CRM's source; treat that as stale.
+
+5. **Start an account's sessions from the maestro's session.**
+   - The CRM sessions started from another session ("CRM team account handover cl-4") had every attach refused by the auto-mode check.
+   - Restarted from cl-4.maestro's session, most attaches worked, but not all. The conductor got all four repositories while the keeper, started the same way, was refused one. The check is per session.
+   - Record each refusal in the agent's JML checklist and bring it to Dinis. Don't route around it.
+
+6. **JML: every agent runs a joiner checklist on boot and a leaver checklist before archiving** (Dinis, ~12:55 UTC).
+   - The checklist covers identity, mandate, policy (ABP, CLAUDE.md, gated paths) and access (repositories, connectors, secrets by name, vaults, schedules), each check with evidence.
+   - Format agent.jml/1: [jml.md](jml.md), example [jml.json](jml.json). cl-4.abp owns the standard.
+   - The maestro renders the account's checklists for Dinis as an infographic.
+   - First findings on account 4:
+     - connectors (Gmail, Drive and others) are attached to sessions that never use them;
+     - some ABPs don't list the agent's role;
+     - vault seals lag behind new keys.
+
+7. **A session's title shows its status at once.** When a session is being archived or replaced, rename it first: `[archived] <title>, now <successor session>`. Otherwise the session list still looks active, which Dinis pointed out on 3 Dec. Then archive it, and keep a leaver record ([leavers-2026-12-03.md](leavers-2026-12-03.md)).
+
+8. **Archiving many sessions in one delegated batch is refused by the permission check as destructive.** Archive one by one, with Dinis's explicit go on a written list.
+
+9. **Agent sessions can't start other sessions; the maestro starts them.**
+   - The decisions agent named its helpers (security, counsel, sherpa) and the maestro started them under Dinis's earlier go-ahead ("and all the setup and collaboration agents it needs").
+   - Point each new agent at the roster file, not at the maestro's memory.
+
+10. **Account 4 is one of Dinis's main accounts.** Its maestro also works from Site__Agent__Maestro, the main maestro repository, as well as its own home (Site__Agent__Maestro__Claude__4).
+
+11. **Keep Dinis's words and their time exact.** I wrote "about 12:45" for words he typed at 12:37; cl-4.decisions caught it at source. Check the time with `date -u` when he speaks, and quote rather than paraphrase.
+
+12. **PrompTugal__News__Website is now only for the PrompTugal news** (Dinis, 3 Dec). The maestros' mailbox is the maestros-channel vault (push with the SG/Send token from the environment, never printed). The old board repository was renamed PrompTugal__News__Website__WebSumit-Edition.
+
+13. **An account's focus changes; the maestro follows it.** Account 4 moved to specific SovereignWebsite work (CRM, AWS, Gmail) on 3 Dec. The same day Dinis asked for an Agent Map cell, to visualise all sessions, agents and the work done, with each account and agent maintaining a JSON file of which session holds which repository.
