@@ -5,7 +5,8 @@ Kept by cl-4.maestro. Account 4 keeps only the sessions its cells need (conducto
 ## The rule (Dinis, 3 Dec 2026)
 
 - When Dinis asks an account to work on a project, that project's cell is added to the account.
-- When an agent starts, it has push access to every repository its work needs: its own `__Agent__` repository, the repositories it works on (for example Site__Tool__CRM, Site__Tool__Google__Gmail) and the cell repository it is part of (`AgileCell__*` or `AgentiCCells__Cell__*`), since that is where the cell's work is captured.
+- When an agent starts, it has push access to every repository its work needs: its own `__Agent__` repository, the repositories it works on (for example Site__Tool__CRM, Site__Tool__Google__Gmail) and the cell repository it is part of (a SovereignWebsite `AgileCell__<Domain>__<Name>` repository, like AgileCell__Security__Cyber-Essentials), since that is where the cell's work is captured.
+- Not AgentiCCells/AgentiCCells__Cell__Email: no work happens on the AgentiCCells account at the moment (Dinis, ~12:56 UTC 3 Dec).
 - Each agent attaches and clones those repositories itself (add_repo, access push) and continues from the state there. Setup is never a yes/no ask for Dinis (12:37 UTC 3 Dec). A refusal goes, word for word, to the maestro.
 - Sessions started from cl-4.maestro's session can attach their repositories; sessions started elsewhere were refused by the auto-mode check (3 Dec), so the maestro starts account 4's sessions.
 
@@ -13,7 +14,7 @@ Kept by cl-4.maestro. Account 4 keeps only the sessions its cells need (conducto
 
 ### CRM
 Moving from account 1 (cl-1.*). Team vault m330f3fd.
-Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home), AgentiCCells/AgentiCCells__Cell__Email (cell: the CRM's source, branch work/crm.dev.a).
+Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home). Cell repository: to be created (proposed AgileCell__Tool__CRM).
 
 | Agent | Session | Own agent repository |
 |---|---|---|
@@ -22,10 +23,10 @@ Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home)
 | cl-4.crm.pm | https://claude.ai/code/session_015gaHdcgomdrixDZEQ3t8JT | Site__Agent__CRM |
 | cl-4.crm.admin-dev | https://claude.ai/code/session_015gaHda3eoqgV2rzjyQEcRa | Site__Agent__Dev |
 
-Superseded 3 Dec (wind down once successors are up): the four sessions started from "CRM team account handover cl-4" and that session itself.
+Superseded 3 Dec and archived: the four sessions started from "CRM team account handover cl-4" and that session itself.
 
 ### Gmail
-Repositories: Site__Tool__Google__Gmail (gmail.google.sovereignweb.site), AgentiCCells/AgentiCCells__Cell__Email (cell: the Gmail engine).
+Repositories: Site__Tool__Google__Gmail (gmail.google.sovereignweb.site). Cell repository: to be created (proposed AgileCell__Tool__Gmail).
 
 | Agent | Session | Own agent repository |
 |---|---|---|
