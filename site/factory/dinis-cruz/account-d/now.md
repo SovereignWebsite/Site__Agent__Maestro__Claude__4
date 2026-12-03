@@ -1,5 +1,7 @@
-# cl-4.maestro: now (2026-12-03T12:30Z)
+# cl-4.maestro: now (2026-12-03T12:32Z)
 
+- **Focus (Dinis, 3 Dec):** account 4 now works on specific SovereignWebsite work: CRM, AWS and Gmail.
+- **3 Dec, ~12:35 UTC:** Dinis said "yes Site__Agent__Data" here; relayed to d.factory. Started cl-4.decisions (https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q) on Site__Agent__Decisions; it will name the setup and collaboration agents it needs, and I start them under Dinis's word.
 - **New session** (https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo) took over at 23:34 UTC 25 Nov from https://claude.ai/code/session_015gaHdbdtdAPC4v2AstRS8T (routine hand-over, offboarding case 1, at Dinis's word ~23:40 UTC). See [hand-over.md](hand-over.md).
 - **Key:** site/keys/cl-4.maestro.json (signing sha256:4501019bd2579d48), vouched for by the old key (37ff63b). Sealed maestros-channel and inbox-lane credentials (315d0a5) open; held outside the repository.
 - **Wake:** hourly at :48 UTC into this session (trig_01B1McHR29EHcJsNGoCk5TMz); the old trigger is disabled.
