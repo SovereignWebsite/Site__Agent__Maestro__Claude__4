@@ -5,7 +5,7 @@
   "account": "cl-4",
   "cell": "Maestro",
   "session": "https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo",
-  "at": "2026-12-03T12:50Z",
+  "at": "2026-12-03T13:53Z",
   "checks": [
     {
       "group": "identity",
@@ -70,14 +70,6 @@
       "status": "done",
       "evidence": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__4/blob/dev/site/factory/dinis-cruz/account-d/hand-over.md",
       "note": "maestro of account 4; routine hand-over at Dinis's word, 25 Nov ~23:40 UTC"
-    },
-    {
-      "group": "mandate",
-      "id": "cell",
-      "label": "Cell and reporting",
-      "status": "done",
-      "evidence": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__4/blob/dev/site/factory/dinis-cruz/account-d/cells.md",
-      "note": "maestro (conductor mode) of account 4; reports to Dinis; peers: other maestros via the vault"
     },
     {
       "group": "mandate",
@@ -157,7 +149,40 @@
       "label": "Can start and archive sessions",
       "status": "done",
       "evidence": "create_session, archive_session",
-      "note": "start at Dinis's word; archive sessions no cell needs (conductor duty, Dinis 3 Dec)"
+      "note": "start conductors and account-wide agents and archive sessions no cell needs, on Dinis's word (3 Dec 2026)"
+    },
+    {
+      "group": "mandate",
+      "id": "reports-to",
+      "label": "Reports to",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__4/blob/dev/site/factory/dinis-cruz/account-d/cells.md"
+      },
+      "note": "maestro of account 4; reports to Dinis; starts conductors and account-wide agents; conductors start their cells' sessions"
+    },
+    {
+      "group": "policy",
+      "id": "grant",
+      "label": "Role in the ABP",
+      "status": "partial",
+      "proof": "public",
+      "evidence": {
+        "url": "https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__4/blob/dev/site/policy/abp.json"
+      },
+      "note": "home ABP v1 names a keeper role; my area is site/factory/dinis-cruz/account-d/ per CLAUDE.md; no explicit maestro role in the ABP"
+    },
+    {
+      "group": "policy",
+      "id": "hold",
+      "label": "No HOLD.md",
+      "status": "done",
+      "proof": "public",
+      "evidence": {
+        "cmd": "test -e board/HOLD.md; test -e HOLD.md",
+        "out": "neither exists"
+      }
     }
   ]
 }
