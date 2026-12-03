@@ -1,6 +1,6 @@
 # Account 4 (cl-4): cells
 
-Kept by cl-4.maestro. Account 4 keeps only the sessions its cells need (conductor mode), plus the maestro. Each cell's conductor runs the cell; the maestro keeps this list and starts sessions.
+Kept by cl-4.maestro. Account 4 keeps only the sessions its cells need (conductor mode), plus the maestro. Each cell's conductor runs the cell and starts the sessions inside it (Dinis, ~13:05 UTC 3 Dec); the maestro keeps this list and starts conductors and account-wide agents.
 
 ## The rule (Dinis, 3 Dec 2026)
 
@@ -14,7 +14,7 @@ Kept by cl-4.maestro. Account 4 keeps only the sessions its cells need (conducto
 
 ### CRM
 Moving from account 1 (cl-1.*). Team vault m330f3fd.
-Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home). Cell repository: AgileCell__Tool__CRM, requested 3 Dec through d.factory at Dinis's word.
+Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home). Cell repository: AgileCell__Tool__CRM asked for 3 Dec; d.factory found the name does not validate today and put two routes to Dinis in its session.
 
 | Agent | Session | Own agent repository |
 |---|---|---|
@@ -22,11 +22,12 @@ Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home)
 | cl-4.crm.keeper | https://claude.ai/code/session_015gaHdb5eeTAw35BUD3cEJg | Site__Tool__CRM (keeper) |
 | cl-4.crm.pm | https://claude.ai/code/session_015gaHdcgomdrixDZEQ3t8JT | Site__Agent__CRM |
 | cl-4.crm.admin-dev | https://claude.ai/code/session_015gaHda3eoqgV2rzjyQEcRa | Site__Agent__Dev |
+| cl-4.crm.design, cl-4.crm.onboarding | started by cl-4.conductor.crm (13:05 UTC) | Site__Agent__Design; Site__Agent__CRM |
 
 Superseded 3 Dec and archived: the four sessions started from "CRM team account handover cl-4" and that session itself.
 
 ### Gmail
-Repositories: Site__Tool__Google__Gmail (gmail.google.sovereignweb.site). Cell repository: AgileCell__Tool__Gmail, requested 3 Dec through d.factory at Dinis's word.
+Repositories: Site__Tool__Google__Gmail (gmail.google.sovereignweb.site). Cell repository: AgileCell__Tool__Gmail asked for 3 Dec; same naming question with Dinis in d.factory's session.
 
 | Agent | Session | Own agent repository |
 |---|---|---|

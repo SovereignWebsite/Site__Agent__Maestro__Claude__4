@@ -15,7 +15,7 @@ For every maestro, so that each one coming online continues from here instead of
    - Setup is never a yes/no ask for Dinis. At 12:37 UTC he called a list of per-session yes/no setup asks "completely wrong".
    - A refused attach goes to the maestro word for word.
 
-3. **Gap from the previous maestros: the CRM and Gmail cells had no cell repository.** Dinis, 3 Dec: "yes create them, since they were gaps from the previous maestros". Requested through d.factory as AgileCell__Tool__CRM and AgileCell__Tool__Gmail (IaC requests, group `cells`, provider `tool`).
+3. **Gap from the previous maestros: the CRM and Gmail cells had no cell repository.** Note from d.factory (13:01 UTC): the exact names AgileCell__Tool__CRM and AgileCell__Tool__Gmail don't validate today (labels are unique across groups, and "tool" is a reserved group name). They need a build/requests.mjs change for Dinis's merge, or another topic such as AgileCell__Product__CRM. Requests are written only on Dinis's word in the factory agent's own session. Dinis, 3 Dec: "yes create them, since they were gaps from the previous maestros". Requested through d.factory as AgileCell__Tool__CRM and AgileCell__Tool__Gmail (IaC requests, group `cells`, provider `tool`).
    - Check every cell you hold for its own AgileCell repository.
    - Only factory agents may write IaC `requests/**`, so a maestro relays the request with Dinis's quoted words.
    - Keep at least one factory agent alive until the requests land.
@@ -40,7 +40,8 @@ For every maestro, so that each one coming online continues from here instead of
 
 8. **Archiving many sessions in one delegated batch is refused by the permission check as destructive.** Archive one by one, with Dinis's explicit go on a written list.
 
-9. **Agent sessions can't start other sessions; the maestro starts them.**
+9. **Conductors start the sessions inside their own cell** (Dinis, in cl-4.conductor.crm's session, ~13:05 UTC 3 Dec: "it is the conductor responsibility to start the sessions inside its area"). His standing rule: "when I ask for one, if it exists I should get the link, if not a new one should be onboarded". The maestro starts conductors and the account-wide agents. Before 13:05 the maestro started everything; that is the history below.
+   - Earlier: agent sessions were thought unable to start sessions, and the maestro started them.
    - The decisions agent named its helpers (security, counsel, sherpa) and the maestro started them under Dinis's earlier go-ahead ("and all the setup and collaboration agents it needs").
    - Point each new agent at the roster file, not at the maestro's memory.
 
