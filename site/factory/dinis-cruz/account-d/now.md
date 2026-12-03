@@ -1,6 +1,6 @@
 # cl-4.maestro: now (2026-12-03T12:39Z)
 
-- **Onboarding rule (Dinis, ~12:45 UTC 3 Dec):** "each agent here needs to be cloning the main repos for that agent and continuing from there". Setup steps (attach and clone your repositories, key, area) are the agent's own work, not yes/no asks for Dinis. Passed to all ten new cl-4 sessions and to b.maestro (vault). Account 4 is one of Dinis's main accounts, so I also work from Site__Agent__Maestro (cloned at /home/user/site__agent__maestro, attached with push).
+- **Onboarding rule (Dinis, 12:37 UTC 3 Dec):** "each agent here needs to be cloning the main repos for that agent and continuing from there". Setup steps (attach and clone your repositories, key, area) are the agent's own work, not yes/no asks for Dinis. Passed to all ten new cl-4 sessions and to b.maestro (vault). Account 4 is one of Dinis's main accounts, so I also work from Site__Agent__Maestro (cloned at /home/user/site__agent__maestro, attached with push).
 - **Started 3 Dec for cl-4.decisions:** cl-4.security (session_015gaHdc7Q6Wq6vkCSkckysY), cl-4.counsel (session_015gaHda71UMJjMhSxMcTB1d), cl-4.sherpa (session_015gaHdbMTu4qJYrDzF3H3fD).
 - **Focus (Dinis, 3 Dec):** account 4 now works on specific SovereignWebsite work: CRM, AWS and Gmail.
 - **3 Dec, ~12:35 UTC:** Dinis said "yes Site__Agent__Data" here; relayed to d.factory. Started cl-4.decisions (https://claude.ai/code/session_015gaHdb1PRR4MBMhz15KM9Q) on Site__Agent__Decisions; it will name the setup and collaboration agents it needs, and I start them under Dinis's word.
