@@ -14,7 +14,7 @@ Kept by cl-4.maestro. Account 4 keeps only the sessions its cells need (conducto
 
 ### CRM
 Moving from account 1 (cl-1.*). Team vault m330f3fd.
-Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home). Cell repository: AgileCell__Tool__CRM asked for 3 Dec; d.factory found the name does not validate today and put two routes to Dinis in its session.
+Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home). Cell repository: AgileCell__Tool__CRM (crm.tool.cells.sovereignweb.site), requested on IaC dev d307390 at Dinis's word (13:08 UTC); made at the next org apply.
 
 | Agent | Session | Own agent repository |
 |---|---|---|
@@ -35,7 +35,7 @@ Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home)
 Superseded 3 Dec and archived: the four sessions started from "CRM team account handover cl-4" and that session itself.
 
 ### Gmail
-Repositories: Site__Tool__Google__Gmail (gmail.google.sovereignweb.site). Cell repository: AgileCell__Tool__Gmail asked for 3 Dec; same naming question with Dinis in d.factory's session.
+Repositories: Site__Tool__Google__Gmail (gmail.google.sovereignweb.site). Cell repository: AgileCell__Tool__Gmail (gmail.tool.cells.sovereignweb.site), requested on IaC dev d307390; made at the next org apply.
 
 | Agent | Session | Own agent repository |
 |---|---|---|
