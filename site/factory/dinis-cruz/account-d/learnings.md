@@ -40,7 +40,7 @@ For every maestro, so that each one coming online continues from here instead of
 
 8. **Archiving many sessions in one delegated batch is refused by the permission check as destructive.** Archive one by one, with Dinis's explicit go on a written list.
 
-9. **Conductors start the sessions inside their own cell** (Dinis, in cl-4.conductor.crm's session, ~13:05 UTC 3 Dec: "it is the conductor responsibility to start the sessions inside its area"). His standing rule: "when I ask for one, if it exists I should get the link, if not a new one should be onboarded". The maestro starts conductors and the account-wide agents. Before 13:05 the maestro started everything; that is the history below.
+9. **Conductors start the sessions inside their own cell** (Dinis, in cl-4.conductor.crm's session, ~13:05 UTC 3 Dec: "it is the conductor responsibility to start the sessions inside its area"). At about 13:06 UTC: "the maestro starts the conductors and it is the conductors that start the sessions inside it's area (like you for CRM)". His standing rule: "when I ask for one, if it exists I should get the link, if not a new one should be onboarded". The maestro starts conductors and the account-wide agents. Before 13:05 the maestro started everything; that is the history below.
    - Earlier: agent sessions were thought unable to start sessions, and the maestro started them.
    - The decisions agent named its helpers (security, counsel, sherpa) and the maestro started them under Dinis's earlier go-ahead ("and all the setup and collaboration agents it needs").
    - Point each new agent at the roster file, not at the maestro's memory.

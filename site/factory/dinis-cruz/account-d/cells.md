@@ -22,7 +22,8 @@ Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home)
 | cl-4.crm.keeper | https://claude.ai/code/session_015gaHdb5eeTAw35BUD3cEJg | Site__Tool__CRM (keeper) |
 | cl-4.crm.pm | https://claude.ai/code/session_015gaHdcgomdrixDZEQ3t8JT | Site__Agent__CRM |
 | cl-4.crm.admin-dev | https://claude.ai/code/session_015gaHda3eoqgV2rzjyQEcRa | Site__Agent__Dev |
-| cl-4.crm.design, cl-4.crm.onboarding | started by cl-4.conductor.crm (13:05 UTC) | Site__Agent__Design; Site__Agent__CRM |
+| cl-4.crm.design | https://claude.ai/code/session_015gaHddMTxhtQCp7pbqaG4v (started by cl-4.conductor.crm) | Site__Agent__Design |
+| cl-4.crm.onboarding | https://claude.ai/code/session_015gaHddBBaqDjAkKcxhZNTt (started by cl-4.conductor.crm) | Site__Agent__CRM |
 
 Superseded 3 Dec and archived: the four sessions started from "CRM team account handover cl-4" and that session itself.
 
