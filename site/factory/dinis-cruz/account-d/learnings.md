@@ -63,3 +63,5 @@ For every maestro, so that each one coming online continues from here instead of
 15. **The maestro starts conductors; conductors start the sessions in their cell. This applies to every account.** Dinis named it as a gap to close on all accounts (3 Dec). A conductor that asks the maestro to start its team's sessions has it the wrong way round.
 
 16. **Record each session's model.** Dinis asked which sessions run on Opus and which on Sonnet. get_session gives configured_model and last_served_model; put both in the account's sessions file so the Agent Map can show them.
+
+17. **Many live sessions share one usage limit.** On 3 Dec, about 20 live sessions on account 4 hit the 5-hour limit at about 14:09 UTC ("You've hit your 5-hour limit · resets 4:40pm (UTC)"). Five failed their turns, and my wakes were delayed. Before calling it a platform fault, check the failed session's last message for the limit. Keeping only the sessions the cells need also keeps the account under its limit.
