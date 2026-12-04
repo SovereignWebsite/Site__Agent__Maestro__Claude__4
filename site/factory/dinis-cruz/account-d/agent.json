@@ -61,12 +61,13 @@
     "log": "maestros-channel vault from-d.md (yk8ih8v1)",
     "vault": "maestros-channel (yk8ih8v1); push with SG_SEND_ACCESS_KEY env var"
   },
-  "updated": "2026-12-03T17:49Z",
+  "updated": "2026-12-04T08:52Z",
   "previous_session": "https://claude.ai/code/session_015gaHdbdtdAPC4v2AstRS8T (handed over 25 Nov 23:34 UTC, offboarding case 1)",
   "focus": "specific SovereignWebsite work: CRM, AWS and Gmail (Dinis, 3 Dec)",
   "repositories": [
     "SovereignWebsite/Site__Agent__Maestro__Claude__4 (home)",
     "SovereignWebsite/Site__Agent__Maestro (main maestro repository; account 4 is a main account)"
   ],
-  "cells": "cells.md"
+  "cells": "cells.md",
+  "last_wake": "2026-12-04T08:48Z: AgileCell__Tool__CRM and AgileCell__Tool__Gmail made by the 08:10 UTC org apply; cl-4.conductor.crm and cl-4.gmail told to attach them"
 }
