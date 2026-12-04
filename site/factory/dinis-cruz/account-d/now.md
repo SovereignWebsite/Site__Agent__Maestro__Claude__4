@@ -1,5 +1,6 @@
 # cl-4.maestro: now (2026-12-04T09:52Z)
 
+- **13:20 UTC, 4 Dec:** Dinis asked why Site__Factory builds keep failing. I wrongly attached SovereignWeb-Site/Site__Factory here and read the runs (Pages not enabled on a private repository; cl-8's question 8). Dinis: ask an agent, and start it if none exists; IaC and work repositories should not be on this session (he removes them; I have no detach tool). Started cl-4.github (session_015gaHdbCzB5UAU7kbKd84p5) with the question. Lesson 21.
 - **09:48 UTC wake, 4 Dec:** after the cell repositories landed, the CRM agents tried to attach AgileCell__Tool__CRM with push at about 08:51 UTC.
   - In: cl-4.conductor.crm (key d7965c7, members 00926dc), cl-4.crm.historian (key cac039a), cl-4.crm.pm.
   - Refused by the auto-mode check, not retried: onboarding, crm.sherpa ("[Undermining Oversight]"), admin-dev, design, keeper, librarian, qa ("[Unauthorized Access]"). Each needs Dinis's word in its own session or an add_repo permission rule. cl-4.gmail waits on Dinis's go for Site__Agent__Mail and AgileCell__Tool__Gmail.

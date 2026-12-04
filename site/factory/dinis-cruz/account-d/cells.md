@@ -48,6 +48,13 @@ Started 3 Dec at Dinis's word: one cell, site and team to visualise all sessions
 |---|---|---|
 | cl-4.conductor.agent-map | https://claude.ai/code/session_015gaHdd1q1iJyWAU6nhF4zB | Site__Agent__Cartographer |
 
+### GitHub and CI (account-wide)
+Started 4 Dec ~13:20 UTC at Dinis's word. Home Site__Agent__GitHub requested (IaC 541389a), not yet made.
+
+| Agent | Session | Own agent repository |
+|---|---|---|
+| cl-4.github | https://claude.ai/code/session_015gaHdbCzB5UAU7kbKd84p5 | Site__Agent__GitHub (pending) |
+
 ### ABP
 | Agent | Session | Own agent repository |
 |---|---|---|

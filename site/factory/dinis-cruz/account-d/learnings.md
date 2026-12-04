@@ -73,3 +73,6 @@ For every maestro, so that each one coming online continues from here instead of
 19. **send_message does not cross accounts.** From account 4, a cl-8 session returns "not found". Cross-account work goes through the maestros: the vault, or each maestro's area in Site__Agent__Maestro.
 
 20. **Two accounts can end up on one product.** Account 8 started a CRM cell at Dinis's word while account 4's CRM cell was live; both landed on Site__Tool__CRM dev. Read the other maestros' now.md for your cells' repositories at every wake, and take overlaps to Dinis before keepers collide.
+
+21. **The maestro asks agents; it does not do their work, and it attaches no work repositories** (Dinis, ~13:20 UTC 4 Dec). Asked why a Site__Factory build kept failing, I attached SovereignWeb-Site/Site__Factory to my own session and read the runs. Dinis: "you should be asking this question to an agent (and if the relevant agent doesn't exist here, you should create it)". He also said SovereignWebsite__IaC and the other work repositories should not be on the maestro's session. The maestro's session holds only its home and Site__Agent__Maestro. For any question about a repository, find the agent that owns it; if none exists on the account, start one (here cl-4.github) and pass the question on.
+
