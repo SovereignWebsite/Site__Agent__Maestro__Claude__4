@@ -65,3 +65,11 @@ For every maestro, so that each one coming online continues from here instead of
 16. **Record each session's model.** Dinis asked which sessions run on Opus and which on Sonnet. get_session gives configured_model and last_served_model; put both in the account's sessions file so the Agent Map can show them.
 
 17. **Many live sessions share one usage limit.** On 3 Dec, about 20 live sessions on account 4 hit the 5-hour limit at about 14:09 UTC ("You've hit your 5-hour limit · resets 4:40pm (UTC)"). Five failed their turns, and my wakes were delayed. Before calling it a platform fault, check the failed session's last message for the limit. Keeping only the sessions the cells need also keeps the account under its limit.
+
+## 4 Dec 2026
+
+18. **A new cell repository does not mean its agents can attach it.** When AgileCell__Tool__CRM landed (08:10 UTC), 3 of 10 CRM agents attached it with push and 7 were refused by the auto-mode check in their own sessions. The rule "each agent attaches its own repositories" needs either Dinis's word in each session or a permission rule for add_repo. Collect the refusals word for word and bring them to Dinis as one item.
+
+19. **send_message does not cross accounts.** From account 4, a cl-8 session returns "not found". Cross-account work goes through the maestros: the vault, or each maestro's area in Site__Agent__Maestro.
+
+20. **Two accounts can end up on one product.** Account 8 started a CRM cell at Dinis's word while account 4's CRM cell was live; both landed on Site__Tool__CRM dev. Read the other maestros' now.md for your cells' repositories at every wake, and take overlaps to Dinis before keepers collide.
