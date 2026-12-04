@@ -1,5 +1,6 @@
 # cl-4.maestro: now (2026-12-04T09:52Z)
 
+- **22:48 UTC, 4 Dec:** relayed to cl-4.abp cl-8's agent.jml/1 proposal 5 (team-key check; Site__Agent__JML 6b32b47; cl-8 outbox 8b3a14d; its direct message had failed). Told cl-4.github that cl-8 reports Site__Factory Pages is now on (one push to deploy), and of cl-8's CI incident (factory gen 1 key in IaC team/keys.json; fix branch work/cl-8.factory-key-gen6 waits on Dinis's merge).
 - **13:20 UTC, 4 Dec:** Dinis asked why Site__Factory builds keep failing. I wrongly attached SovereignWeb-Site/Site__Factory here and read the runs (Pages not enabled on a private repository; cl-8's question 8). Dinis: ask an agent, and start it if none exists; IaC and work repositories should not be on this session (he removes them; I have no detach tool). Started cl-4.github (session_015gaHdbCzB5UAU7kbKd84p5) with the question. Lesson 21.
 - **09:48 UTC wake, 4 Dec:** after the cell repositories landed, the CRM agents tried to attach AgileCell__Tool__CRM with push at about 08:51 UTC.
   - In: cl-4.conductor.crm (key d7965c7, members 00926dc), cl-4.crm.historian (key cac039a), cl-4.crm.pm.
