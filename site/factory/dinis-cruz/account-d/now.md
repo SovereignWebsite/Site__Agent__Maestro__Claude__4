@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-05T17:22Z, gen 2)
+# cl-4.maestro: now (2026-12-05T17:30Z, gen 2)
+
+- **17:30 UTC, 5 Dec:** Dinis (cl-4.crm.conductor's session, ~16:05 UTC, read at source): design agencies "needs a cell and the repo for the cell"; the design-agencies session and the maestro are the only sessions to hold the CRM vault key he uses online. Repository request (SovereignWebsite/AgileCell__CRM__Design-Agencies, lead cl-4.crm.design-agencies, maintainer cl-4.crm.conductor) passed to cl-4.infra; key copy to be sealed to me.
 
 - **17:20 UTC, 5 Dec:** factory.d (d.factory) is now cl-4.infra@dinis, the SovereignWebsite__IaC infrastructure agent (https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E); it reports Dinis's word for the rename. New key IaC 7a93cd6; abp.json entry 1ac67f2 waits on Dinis's merge; Site__Agent__Infra requested (32bd89c). cells.md updated.
 
