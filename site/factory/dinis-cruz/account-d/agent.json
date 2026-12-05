@@ -24,7 +24,7 @@
   },
   "state": "active",
   "wake": "hourly at :48 UTC (trig_018NY9rtCEr7oYnHHUe6Jj5y, bound to gen 3 from 19:48 UTC 5 Dec; gen 2's trig_016HTFUcHf6cHzqrSsKnDd3s disabled); the only scheduled wake on account 4 (Dinis, ~23:50 UTC 26 Nov)",
-  "context_tokens": 60000,
+  "context_tokens": 150000,
   "waiting_on": [
     {
       "what": "home-repository access for account D's agents (add_repo refused in their sessions)",
@@ -62,7 +62,7 @@
     "vault": "maestros-channel (yk8ih8v1); push with SG_SEND_ACCESS_KEY env var",
     "account_vault": "cl4-maestro-vault (rwi3w8mf): every vault key account 4 holds; its key held outside any repository; hand-over proof by sha256 challenge"
   },
-  "updated": "2026-12-05T19:05Z",
+  "updated": "2026-12-05T19:50Z",
   "previous_session": "https://claude.ai/code/session_015gaHdeb1aFkDatLizp53wZ (gen 2, recycled at ~440k tokens at Dinis's word, 5 Dec ~18:55 UTC)",
   "focus": "specific SovereignWebsite work: CRM, AWS and Gmail (Dinis, 3 Dec)",
   "repositories": [
@@ -70,7 +70,7 @@
     "SovereignWebsite/Site__Agent__Maestro (main maestro repository; account 4 is a main account)"
   ],
   "cells": "cells.md",
-  "last_wake": "2026-12-05T19:05Z: gen 3 take-over (key d05fa23, vault proof matched, handover-check rotated)",
+  "last_wake": "2026-12-05T19:48Z: first gen 3 wake; cl-4.crm.conductor started design-agencies researcher and journalist (19:01Z); design-agencies asks Dinis which 3 to 5 agencies to start with; vault quiet",
   "generation": 3,
   "session_depth": "3 (lineage limit 8; Dinis, 5 Dec ~18:55 UTC: stay within 4, so gen 4 is the last the maestro starts itself)"
 }

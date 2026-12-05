@@ -1,4 +1,6 @@
-# Account 4 (cl-4), today: who is doing what (2026-12-04T08:52Z)
+# Account 4 (cl-4), today: who is doing what (2026-12-05T19:50Z)
+
+5 Dec 19:50 UTC: maestro is gen 3 (session_015gaHdbLS9JYUiK8ihyRkNi). Live: CRM cell (conductor, keeper, admin-dev, pm, design, onboarding, llm, ontologist, historian, sherpa, librarian, qa, email, vault-share), design-agencies lead with researcher and journalist (new 19:01 UTC), decisions team (decisions, security, counsel, sherpa), cl-4.abp, cl-4.github, cl-4.gmail, Agent Map conductor. Roster: cells.md.
 
 4 Dec 08:48 UTC: cell repositories AgileCell__Tool__CRM and AgileCell__Tool__Gmail now exist (org apply 08:10 UTC); their agents attach them. Live roster: cells.md.
 
