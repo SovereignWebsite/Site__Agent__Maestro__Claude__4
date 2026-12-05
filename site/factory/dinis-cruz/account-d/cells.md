@@ -61,7 +61,7 @@ Started 4 Dec ~13:20 UTC at Dinis's word. Home Site__Agent__GitHub requested (Ia
 | cl-4.abp | https://claude.ai/code/session_015gaHdauHJFrh5sNmknvUjw | Site__Agent__ABP |
 
 ### Factory (kept for now)
-d.factory (https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E) stays until the cell repository requests land: only factory agents may write IaC requests.
+cl-4.infra@dinis (formerly d.factory / factory.d; https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E) is the infrastructure agent for SovereignWebsite__IaC: pipelines, policy, organisation, requests, DNS. Renamed 5 Dec (its message, ~17:20 UTC; new key in IaC team/keys.json 7a93cd6, abp.json entry 1ac67f2 waits on Dinis's merge, home Site__Agent__Infra requested 32bd89c).
 
 ### AWS
 Named by Dinis as an account 4 focus (3 Dec). No cell yet: repository Site__Agent__AWS exists; roster waits on Dinis.

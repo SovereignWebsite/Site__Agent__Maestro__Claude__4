@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-05T15:53Z, gen 2)
+# cl-4.maestro: now (2026-12-05T17:22Z, gen 2)
+
+- **17:20 UTC, 5 Dec:** factory.d (d.factory) is now cl-4.infra@dinis, the SovereignWebsite__IaC infrastructure agent (https://claude.ai/code/session_015gaHde6kToHbUHDD8AN72E); it reports Dinis's word for the rename. New key IaC 7a93cd6; abp.json entry 1ac67f2 waits on Dinis's merge; Site__Agent__Infra requested (32bd89c). cells.md updated.
 
 - **15:47 UTC, 5 Dec, gen 2 takes over** (https://claude.ai/code/session_015gaHdeb1aFkDatLizp53wZ) from gen 1 (https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo, ~660k tokens) at Dinis's word "yes, recycle all three" (~15:38 UTC). Key signing sha256:e275b17825255171 committed by gen 1 (98c31e5); maestros-channel and inbox-lane seals open (held outside the repository); vault cloned; wake trig_016HTFUcHf6cHzqrSsKnDd3s. Site__Agent__Maestro key swap asked of gen 1 (its signer check needs the old key for a change to an existing key file).
 - **15:53 UTC, 5 Dec:** archived gen 1 maestro (its Site__Agent__Maestro key swap 6df2ee8, nothing unpushed) and cl-4.security gen 1 (key swap 42b0bdd, gen 1 key retired, nothing unpushed). cl-4.decisions gen 1 archived too (key swap a0ffddf, gen 2 first commit 7669b25, nothing unpushed). All three recycles done; gen 2 of each 🟢.
