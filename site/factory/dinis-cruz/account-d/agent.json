@@ -5,14 +5,14 @@
     "maestro.d (account-d)"
   ],
   "account": "cl-4 (formerly account D)",
-  "session": "https://claude.ai/code/session_015gaHdeb1aFkDatLizp53wZ",
+  "session": "https://claude.ai/code/session_015gaHdbLS9JYUiK8ihyRkNi",
   "home": "SovereignWebsite/Site__Agent__Maestro__Claude__4 (Dinis, 25 Nov ~23:25 UTC: 'you are now Site__Agent__Maestro__Claude__4')",
   "role": "maestro of Claude account 4: conducts its conductors and central circle, relays between the maestros, briefs Dinis",
   "keys": {
     "home": {
       "file": "site/keys/cl-4.maestro.json",
-      "fingerprint": "sha256:c24a5762fa38047c",
-      "signing_fingerprint": "sha256:e275b17825255171"
+      "fingerprint": "sha256:6cc7b86404ff23cb",
+      "signing_fingerprint": "sha256:252df407ca1c36fc"
     },
     "promptugal": {
       "id": "maestro.d-account-d",
@@ -23,7 +23,7 @@
     }
   },
   "state": "active",
-  "wake": "hourly at :48 UTC (trig_016HTFUcHf6cHzqrSsKnDd3s, bound to gen 2; gen 1's trig_01B1McHR29EHcJsNGoCk5TMz disabled); the only scheduled wake on account 4 (Dinis, ~23:50 UTC 26 Nov)",
+  "wake": "hourly at :48 UTC (trig_018NY9rtCEr7oYnHHUe6Jj5y, bound to gen 3 from 19:48 UTC 5 Dec; gen 2's trig_016HTFUcHf6cHzqrSsKnDd3s disabled); the only scheduled wake on account 4 (Dinis, ~23:50 UTC 26 Nov)",
   "context_tokens": 60000,
   "waiting_on": [
     {
@@ -59,16 +59,18 @@
   ],
   "channels": {
     "log": "maestros-channel vault from-d.md (yk8ih8v1)",
-    "vault": "maestros-channel (yk8ih8v1); push with SG_SEND_ACCESS_KEY env var"
+    "vault": "maestros-channel (yk8ih8v1); push with SG_SEND_ACCESS_KEY env var",
+    "account_vault": "cl4-maestro-vault (rwi3w8mf): every vault key account 4 holds; its key held outside any repository; hand-over proof by sha256 challenge"
   },
-  "updated": "2026-12-04T09:52Z",
-  "previous_session": "https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo (gen 1, recycled at ~660k tokens at Dinis's word, 5 Dec ~15:38 UTC)",
+  "updated": "2026-12-05T19:05Z",
+  "previous_session": "https://claude.ai/code/session_015gaHdeb1aFkDatLizp53wZ (gen 2, recycled at ~440k tokens at Dinis's word, 5 Dec ~18:55 UTC)",
   "focus": "specific SovereignWebsite work: CRM, AWS and Gmail (Dinis, 3 Dec)",
   "repositories": [
     "SovereignWebsite/Site__Agent__Maestro__Claude__4 (home)",
     "SovereignWebsite/Site__Agent__Maestro (main maestro repository; account 4 is a main account)"
   ],
   "cells": "cells.md",
-  "last_wake": "2026-12-04T09:48Z: 7 CRM agents refused attaching AgileCell__Tool__CRM; CRM overlap with cl-8 with Dinis (cl-4.decisions C12)",
-  "generation": 2
+  "last_wake": "2026-12-05T19:05Z: gen 3 take-over (key d05fa23, vault proof matched, handover-check rotated)",
+  "generation": 3,
+  "session_depth": "3 (lineage limit 8; Dinis, 5 Dec ~18:55 UTC: stay within 4, so gen 4 is the last the maestro starts itself)"
 }
