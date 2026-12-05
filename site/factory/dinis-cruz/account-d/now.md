@@ -1,4 +1,7 @@
-# cl-4.maestro: now (2026-12-04T09:52Z)
+# cl-4.maestro: now (2026-12-05T15:55Z, gen 2)
+
+- **15:47 UTC, 5 Dec, gen 2 takes over** (https://claude.ai/code/session_015gaHdeb1aFkDatLizp53wZ) from gen 1 (https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo, ~660k tokens) at Dinis's word "yes, recycle all three" (~15:38 UTC). Key signing sha256:e275b17825255171 committed by gen 1 (98c31e5); maestros-channel and inbox-lane seals open (held outside the repository); vault cloned; wake trig_016HTFUcHf6cHzqrSsKnDd3s. Site__Agent__Maestro key swap asked of gen 1 (its signer check needs the old key for a change to an existing key file).
+- **Recycles started (same word):** cl-4.decisions gen 2 https://claude.ai/code/session_015gaHdeAVBckfCVaBjho53x (gen 1 session_015gaHdb1PRR4MBMhz15KM9Q) and cl-4.security gen 2 https://claude.ai/code/session_015gaHdcA1bmYJ7P3jWfFw9u (gen 1 session_015gaHdc7Q6Wq6vkCSkckysY). Each gen 1 signs its successor's key swap, pushes, goes ⚫; then I archive it.
 
 - **15:35 UTC, 5 Dec:** Dinis asked for cl-4.crm.design-agencies (he gives the brief in its session); asked cl-4.crm.conductor to start it (parent-only rule). Title protocol (Site__Agent__Maestro CLAUDE.md line 12) was not followed on account 4: my title set, every direct child and the CRM cell told. My context is ~658k tokens, past the 300k recycle line (no-auto-compaction rule): ♻️ set; successor waits on Dinis's word.
 - **15:22 UTC, 5 Dec, Dinis here:** "yes, move the CRM cell from cl-8 to here". Passed to cl-4.conductor.crm (it takes over cl-8 CRM work and starts successors for the roles it lacks; cl-4.crm.keeper is the one keeper), to cl-4.decisions (records crm-one-keeper settled) and to cl-8.maestro by vault (its CRM agents hand over, retire keys, archive).

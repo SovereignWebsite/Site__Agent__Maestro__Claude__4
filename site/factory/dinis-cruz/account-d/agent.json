@@ -5,14 +5,14 @@
     "maestro.d (account-d)"
   ],
   "account": "cl-4 (formerly account D)",
-  "session": "https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo",
+  "session": "https://claude.ai/code/session_015gaHdeb1aFkDatLizp53wZ",
   "home": "SovereignWebsite/Site__Agent__Maestro__Claude__4 (Dinis, 25 Nov ~23:25 UTC: 'you are now Site__Agent__Maestro__Claude__4')",
   "role": "maestro of Claude account 4: conducts its conductors and central circle, relays between the maestros, briefs Dinis",
   "keys": {
     "home": {
       "file": "site/keys/cl-4.maestro.json",
-      "fingerprint": "sha256:d727af71c1b42cbf",
-      "signing_fingerprint": "sha256:4501019bd2579d48"
+      "fingerprint": "sha256:c24a5762fa38047c",
+      "signing_fingerprint": "sha256:e275b17825255171"
     },
     "promptugal": {
       "id": "maestro.d-account-d",
@@ -23,7 +23,7 @@
     }
   },
   "state": "active",
-  "wake": "hourly at :48 UTC (trig_01B1McHR29EHcJsNGoCk5TMz); the only scheduled wake on account 4 (Dinis, ~23:50 UTC 26 Nov); PrompTugal steps removed (Dinis, 3 Dec)",
+  "wake": "hourly at :48 UTC (trig_016HTFUcHf6cHzqrSsKnDd3s, bound to gen 2; gen 1's trig_01B1McHR29EHcJsNGoCk5TMz disabled); the only scheduled wake on account 4 (Dinis, ~23:50 UTC 26 Nov)",
   "context_tokens": 60000,
   "waiting_on": [
     {
@@ -62,12 +62,13 @@
     "vault": "maestros-channel (yk8ih8v1); push with SG_SEND_ACCESS_KEY env var"
   },
   "updated": "2026-12-04T09:52Z",
-  "previous_session": "https://claude.ai/code/session_015gaHdbdtdAPC4v2AstRS8T (handed over 25 Nov 23:34 UTC, offboarding case 1)",
+  "previous_session": "https://claude.ai/code/session_015gaHdaUZWyhvN7nQ4fEmMo (gen 1, recycled at ~660k tokens at Dinis's word, 5 Dec ~15:38 UTC)",
   "focus": "specific SovereignWebsite work: CRM, AWS and Gmail (Dinis, 3 Dec)",
   "repositories": [
     "SovereignWebsite/Site__Agent__Maestro__Claude__4 (home)",
     "SovereignWebsite/Site__Agent__Maestro (main maestro repository; account 4 is a main account)"
   ],
   "cells": "cells.md",
-  "last_wake": "2026-12-04T09:48Z: 7 CRM agents refused attaching AgileCell__Tool__CRM; CRM overlap with cl-8 with Dinis (cl-4.decisions C12)"
+  "last_wake": "2026-12-04T09:48Z: 7 CRM agents refused attaching AgileCell__Tool__CRM; CRM overlap with cl-8 with Dinis (cl-4.decisions C12)",
+  "generation": 2
 }
