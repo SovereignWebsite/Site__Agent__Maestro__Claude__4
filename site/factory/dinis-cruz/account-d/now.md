@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-05T17:30Z, gen 2)
+# cl-4.maestro: now (2026-12-05T18:40Z, gen 2)
+
+- **18:28 UTC, 5 Dec, Dinis here:** the table of all the maestros "should be on a web page". https://maestro.agents.sovereignweb.site/accounts/ now draws from accounts.json with a Wakes column (Site__Agent__Maestro 52c3fd2); cl-4 row current; other maestros asked in the vault to fill room, wakes and session. My context is ~386k tokens, past the 300k line: ♻️ set, restart.md written; gen 3 waits on Dinis's word.
 
 - **17:30 UTC, 5 Dec:** Dinis (cl-4.crm.conductor's session, ~16:05 UTC, read at source): design agencies "needs a cell and the repo for the cell"; the design-agencies session and the maestro are the only sessions to hold the CRM vault key he uses online. Repository request (SovereignWebsite/AgileCell__CRM__Design-Agencies, lead cl-4.crm.design-agencies, maintainer cl-4.crm.conductor) passed to cl-4.infra, written as SovereignWebsite__IaC 3b08302 (design-agencies.crm.cells.sovereignweb.site; also a build change, topic provider_label); waits on Dinis's merge (requests/**, build/**). Key copy to be sealed to me.
 
