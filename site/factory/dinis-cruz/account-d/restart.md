@@ -15,3 +15,4 @@ Gen 2 (https://claude.ai/code/session_015gaHdeb1aFkDatLizp53wZ) reported ~386k t
 - Design-agencies cell: request IaC 3b08302 (AgileCell__CRM__Design-Agencies) waits on Dinis's merge; cl-4.crm.design-agencies waits on Dinis's "go"; it and the maestro are the only sessions to hold the CRM vault key Dinis uses online (copy to be sealed to the maestro).
 - Accounts page https://maestro.agents.sovereignweb.site/accounts/ renders from site/accounts/accounts.json (Site__Agent__Maestro 52c3fd2) with a Wakes column; maestros asked (vault 18:4xZ) to fill room, wakes and session.
 - Open with Dinis via cl-4.decisions: crm-cell-permissions, C13, C4, U1, U3.
+- Shared maestros key vault (Dinis, ~18:45 UTC 5 Dec): pass its key to gen 3 with the other seals once Dinis has shared it; until then, every vault key we learn of goes to it as soon as it exists. m330f3fd and hdhee55y (CRM test and UI vaults) are lost to account 4: only Dinis can re-share them.

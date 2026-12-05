@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-05T18:40Z, gen 2)
+# cl-4.maestro: now (2026-12-05T18:50Z, gen 2)
+
+- **~18:45 UTC, 5 Dec, Dinis here (after the CRM test vault m330f3fd turned out sealed only to gone account 1 keys):** "you really need to have that flow where we don't lose any vault keys. So you need to have a shared Maestro vault, and maybe I'll share with the QR code amongst all of you ... we definitely need to have a shared vault key so all of you can access that, and that's very important." Plan: one shared maestros key vault; Dinis makes it in his browser and shares its key to every maestro (QR); each maestro passes it to its successor at hand-over like maestros-channel; every vault key any agent on any account receives is written into it (one file per vault: name, id, purpose, holders), so no key dies with a session. Told all maestros (vault) and cl-4.decisions (to record).
 
 - **18:28 UTC, 5 Dec, Dinis here:** the table of all the maestros "should be on a web page". https://maestro.agents.sovereignweb.site/accounts/ now draws from accounts.json with a Wakes column (Site__Agent__Maestro 52c3fd2); cl-4 row current; other maestros asked in the vault to fill room, wakes and session. My context is ~386k tokens, past the 300k line: ♻️ set, restart.md written; gen 3 waits on Dinis's word.
 
