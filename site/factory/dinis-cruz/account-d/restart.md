@@ -1,6 +1,6 @@
 # cl-4.maestro: restart (hand-over from gen 3, written 5 Dec 2026 ~22:50 UTC)
 
-Gen 3 (https://claude.ai/code/session_015gaHdbLS9JYUiK8ihyRkNi, session depth 3) was at ~225k tokens at 22:48 UTC 5 Dec; the recycle line is 300k (Site__Agent__Maestro CLAUDE.md, no-auto-compaction). Gen 4 is session depth 4: Dinis (5 Dec ~18:55 UTC) wants depth kept within 4, so gen 4 is the last generation the maestro starts itself; past that Dinis starts it. Read Site__Agent__Maestro CLAUDE.md first, then this repository's CLAUDE.md and this area: cells.md, now.md, learnings.md, agent.json.
+Gen 3 (https://claude.ai/code/session_015gaHdbLS9JYUiK8ihyRkNi, session depth 3) was at ~225k tokens at 22:48 UTC 5 Dec; the recycle line for maestros is 375k (Site__Agent__Maestro CLAUDE.md; Dinis 5 Dec ~23:25 UTC proposes about 400k with compaction allowed for maestros, see Site__Agent__Maestro 446296e). Gen 4 is session depth 4: Dinis (5 Dec ~18:55 UTC) wants depth kept within 4, so gen 4 is the last generation the maestro starts itself; past that Dinis starts it. Read Site__Agent__Maestro CLAUDE.md first, then this repository's CLAUDE.md and this area: cells.md, now.md, learnings.md, agent.json.
 
 ## Take-over steps (as gen 3 did them)
 1. Clone this repository and SovereignWebsite/Site__Agent__Maestro (dev) with git clone --depth 1; attach both with push. No work repositories.
