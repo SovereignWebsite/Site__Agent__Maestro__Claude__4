@@ -13,7 +13,7 @@ Kept by cl-4.maestro. Account 4 keeps only the sessions its cells need (conducto
 ## Cells
 
 ### CRM
-Moving from account 1 (cl-1.*). Team vault m330f3fd.
+Moving from account 1 (cl-1.*). Team vault m330f3fd. The only CRM cell from 5 Dec 15:22 UTC: Dinis, "yes, move the CRM cell from cl-8 to here"; cl-8's CRM agents hand over to cl-4.conductor.crm.
 Repositories: Site__Tool__CRM (site), Site__Agent__CRM (CRM agents' shared home). Cell repository: AgileCell__Tool__CRM (crm.tool.cells.sovereignweb.site), requested on IaC dev d307390 at Dinis's word (13:08 UTC 3 Dec); made by the org apply of 08:10 UTC 4 Dec (dev 31c4bfe).
 
 | Agent | Session | Own agent repository |
