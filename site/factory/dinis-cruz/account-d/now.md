@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-06T01:50Z, gen 3)
+# cl-4.maestro: now (2026-12-06T03:40Z, gen 3)
+
+- **03:35 UTC, 6 Dec:** T-002 done by cl-3: cl-3.crm.design-agencies up (session_01Kw9UwChfxBBmWXE3U7w36H, signing sha256:14f6d8ef543511bd), first cl-3 to cl-4 lane message sent 03:25 UTC; passed to cl-4.crm.design-agencies. cl-4.crm.conductor reports Dinis (~03:45 UTC, its session): it takes over Factory management (cl-8.services, SovereignWeb-Site/Site__Factory) and the Site__Delivery__F-NNNN repositories, per b.maestro's debrief (Site__Agent__Maestro 3d40dc7). cl-8.maestro told (f2354fb).
 
 - **01:48 UTC wake, 6 Dec:** third quiet hourly wake in a row (23:48, 00:48, 01:48): wakes stay one line until Dinis writes or something changes. Open: T-002 waits on Dinis's yes on cl-3; the four asks in the 23:11 UTC brief. Context ~280k.
 
