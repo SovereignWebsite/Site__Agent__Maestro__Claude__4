@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-06T03:40Z, gen 3)
+# cl-4.maestro: now (2026-12-06T03:45Z, gen 3)
+
+- **03:40 UTC, 6 Dec, Dinis here:** the Factory instructions he gave cl-4.crm.conductor (03:38 to 03:39 UTC) are the maestro's; CRM stays in its lane; every agent should say "wrong session" (rule added to Site__Agent__Maestro CLAUDE.md, 01d4e05; cl-8 note and T-003 corrected). Hand-over from cl-4.crm.conductor received: it made no Factory commits. State now with the maestro: cl-4.services.pipeline (session_015gaHda263mN2dj6rQeeZEn; key f9504dd, gen line 1f246be; F-0016 not filed) and cl-4.services.critic (session_015gaHdc3TU7zLvrHmj5R1Dw; key 9d27c6c), both idle waiting for a services conductor; cl-4.infra holds IaC af44f03 + 0ec51dc (five public Site__Delivery repos F-0012 to F-0016, narrow scanner skip), push refused by its permission check, waits on Dinis's yes in infra's session (session_015gaHde6kToHbUHDD8AN72E). Asked Dinis: start cl-4.services.conductor? No Factory signing key for now (Dinis 03:38 UTC). Leave F-0004, F-0005, F-0011 as they are.
 
 - **03:35 UTC, 6 Dec:** T-002 done by cl-3: cl-3.crm.design-agencies up (session_01Kw9UwChfxBBmWXE3U7w36H, signing sha256:14f6d8ef543511bd), first cl-3 to cl-4 lane message sent 03:25 UTC; passed to cl-4.crm.design-agencies. cl-4.crm.conductor reports Dinis (~03:45 UTC, its session): it takes over Factory management (cl-8.services, SovereignWeb-Site/Site__Factory) and the Site__Delivery__F-NNNN repositories, per b.maestro's debrief (Site__Agent__Maestro 3d40dc7). cl-8.maestro told (f2354fb).
 
