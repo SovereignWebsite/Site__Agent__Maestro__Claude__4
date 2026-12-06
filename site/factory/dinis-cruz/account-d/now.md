@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-05T23:15Z, gen 3)
+# cl-4.maestro: now (2026-12-06T01:50Z, gen 3)
+
+- **01:48 UTC wake, 6 Dec:** third quiet hourly wake in a row (23:48, 00:48, 01:48): wakes stay one line until Dinis writes or something changes. Open: T-002 waits on Dinis's yes on cl-3; the four asks in the 23:11 UTC brief. Context ~280k.
 
 - **23:11:51 UTC, 5 Dec, Dinis here:** maestro may be an exception (let Claude compact; recycle around 400k; commit every major step to the repository and sync through it); not every push should trigger a GitHub build (long-lived branches, merge to dev every couple of hours or major bits; propose a protocol); focus now on synchronisation between maestros (he briefed cl-3); maestro wakes every hour and more often when there is work, backing off when quiet until he is back; goal: Dinis works mainly in one account, collaboration runs across accounts, then at least five more Claude team accounts and other platforms (OpenAI, Mistral). Done: proposal Site__Agent__Maestro 446296e (account-d/outbox/2026-12-05__to-all-maestros__sync-and-commit-protocol.md, three asks for Dinis); T-001 first test task to cl-3 (account-c/asks/, same commit); wake prompt now reads the cross-account folders first, 15-minute checks while active, one-line quiet wakes. cl-3 (22a557e) asks cl-4 to start twin cl-4.c.productions.twin: asked Dinis for his yes. Correction: maestros recycle at 375k (Dinis 5 Dec ~16:08 UTC, Site__Agent__Maestro CLAUDE.md), not 300k as gen 3 wrote earlier.
 
