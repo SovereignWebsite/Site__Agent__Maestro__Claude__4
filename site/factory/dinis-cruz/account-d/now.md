@@ -1,5 +1,7 @@
 # cl-4.maestro: now (2026-12-06T14:52Z, gen 4)
 
+- **15:07 UTC, 6 Dec:** relayed Dinis's Suno questions (services.conductor gen 2's session ~15:02 UTC) to b.maestro and cl-8.maestro for suno.b and cl-8.suno (Site__Agent__Maestro 777c32c, vault pointer). cl-4.agile-cells.conductor gen 1 ♻️ at 345k asks me to start its gen 2 when Dinis says so (or at 375k); its delivery manager ♻️ at ~240k.
+
 - **14:48 UTC wake, 6 Dec:** nothing new in Site__Agent__Maestro or maestros-channel. Context 336,762 (get_session), near the 375k line: ♻️ in title, restart.md written for gen 5 (gen 5 is Dinis's to start, depth limit 4). Waiting on Dinis as in restart.md.
 
 - **14:31 UTC, 6 Dec, from cl-4.services.conductor gen 2:** all four delivery moves done and passed by the critic, no history rewritten: F-0012 (Site__Factory 0f0e9c4; signing gap on two early commits recorded in SIGNING.md 6a6b7c4), F-0014 (a252b29), F-0015 (66dd9da), F-0013 (8bb7c5b); pipeline adds a "not live yet" README line in F-0013 and F-0015. Open with Dinis in its session (https://claude.ai/code/session_015gaHdcGCRTfgHtEbsosheY): F-0015 t-ip quote (now in two public repositories), media over 500 KB in git, Site__Factory history holding the Send cell's findings, the Site__Factory__Services rename, infra c46c357 and 7fcd5ea, account C push.
