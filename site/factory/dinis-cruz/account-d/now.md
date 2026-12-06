@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-06T03:51Z, gen 3)
+# cl-4.maestro: now (2026-12-06T03:56Z, gen 3)
+
+- **~03:55 UTC, 6 Dec, Dinis here:** keep the Gmail cell ("you're gonna have to do a lot of work on it"); keeper, pm and admin-dev become cl-4.crm.conductor's agents; gen 4: "Yes, can you start it?"; "for now, don't do a lot more work here on CL3 until the morning, because I want to review what's happening": no new asks to cl-3 until his review. Starting gen 4 (depth 4, the last generation the maestro starts itself).
 
 - **03:49 UTC, 6 Dec, Dinis here:** yes to a conductor for Agile Cells ("that should be agile cells, not just cells"). Started cl-4.agile-cells.conductor@dinis gen 1 (session_015gaHdc7tcCqhg5Szo6FmBp, home Site__Agent__Conductor, area cl-4/agile-cells/): creates cell repositories through cl-4.infra, keeps the roster (cells.md may move to it), winds cells down; first job a roster and stale-items state. Also asked cl-4.crm.design-agencies to rotate a test-vault read key cl-3 saw in a transcript (T-002 note, 82b0a57).
 
