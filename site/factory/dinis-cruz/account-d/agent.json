@@ -5,14 +5,14 @@
     "maestro.d (account-d)"
   ],
   "account": "cl-4 (formerly account D)",
-  "session": "https://claude.ai/code/session_015gaHdbLS9JYUiK8ihyRkNi",
+  "session": "https://claude.ai/code/session_015gaHddmZJMh6NdK9CnGiTe",
   "home": "SovereignWebsite/Site__Agent__Maestro__Claude__4 (Dinis, 25 Nov ~23:25 UTC: 'you are now Site__Agent__Maestro__Claude__4')",
   "role": "maestro of Claude account 4: conducts its conductors and central circle, relays between the maestros, briefs Dinis",
   "keys": {
     "home": {
       "file": "site/keys/cl-4.maestro.json",
-      "fingerprint": "sha256:6cc7b86404ff23cb",
-      "signing_fingerprint": "sha256:252df407ca1c36fc"
+      "fingerprint": "sha256:c8dadd5849586d3d",
+      "signing_fingerprint": "sha256:54465ed96da147ed"
     },
     "promptugal": {
       "id": "maestro.d-account-d",
@@ -23,8 +23,8 @@
     }
   },
   "state": "active",
-  "wake": "hourly at :48 UTC (trig_018NY9rtCEr7oYnHHUe6Jj5y, bound to gen 3 from 19:48 UTC 5 Dec; gen 2's trig_016HTFUcHf6cHzqrSsKnDd3s disabled); the only scheduled wake on account 4 (Dinis, ~23:50 UTC 26 Nov)",
-  "context_tokens": 225000,
+  "wake": "every 2 hours at :48 UTC overnight (trig_015Ef9RVrhUHjYw5M2kH3A8c, 48 */2 * * *, bound to gen 4 from 04:48 UTC 6 Dec; Dinis ~04:25 UTC: not real-time mode, 'continue slowly until I'm back online'); back to hourly at 06:48 UTC or when Dinis writes. Gen 3's trig_018NY9rtCEr7oYnHHUe6Jj5y disabled. The only scheduled wake on account 4",
+  "context_tokens": 0,
   "waiting_on": [
     {
       "what": "home-repository access for account D's agents (add_repo refused in their sessions)",
@@ -62,15 +62,15 @@
     "vault": "maestros-channel (yk8ih8v1); push with SG_SEND_ACCESS_KEY env var",
     "account_vault": "cl4-maestro-vault (rwi3w8mf): every vault key account 4 holds; its key held outside any repository; hand-over proof by sha256 challenge"
   },
-  "updated": "2026-12-05T22:50Z",
-  "previous_session": "https://claude.ai/code/session_015gaHdeb1aFkDatLizp53wZ (gen 2, recycled at ~440k tokens at Dinis's word, 5 Dec ~18:55 UTC)",
+  "updated": "2026-12-06T04:30Z",
+  "previous_session": "https://claude.ai/code/session_015gaHdbLS9JYUiK8ihyRkNi (gen 3, handed over at ~587k tokens at Dinis's word 'Gen 4. Yes, can you start it?', 6 Dec ~03:55 UTC)",
   "focus": "specific SovereignWebsite work: CRM, AWS and Gmail (Dinis, 3 Dec)",
   "repositories": [
     "SovereignWebsite/Site__Agent__Maestro__Claude__4 (home)",
     "SovereignWebsite/Site__Agent__Maestro (main maestro repository; account 4 is a main account)"
   ],
   "cells": "cells.md",
-  "last_wake": "2026-12-05T22:48Z: design-agencies asks Dinis to agree to researcher ideas 3 and 5 and pick 3 to 5 agencies; restart.md written for gen 4 (depth 4, last self-started)",
-  "generation": 3,
-  "session_depth": "3 (lineage limit 8; Dinis, 5 Dec ~18:55 UTC: stay within 4, so gen 4 is the last the maestro starts itself)"
+  "last_wake": "2026-12-06T04:30Z: gen 4 took over from gen 3 (key 422a48d, vault proof matched, handover-check rotated, wake moved)",
+  "generation": 4,
+  "session_depth": "4 (lineage limit 8; Dinis, 5 Dec ~18:55 UTC: stay within 4, so gen 5 is started by Dinis)"
 }
