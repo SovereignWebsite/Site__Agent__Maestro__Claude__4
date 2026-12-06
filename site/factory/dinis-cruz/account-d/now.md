@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-06T17:50Z, gen 4)
+# cl-4.maestro: now (2026-12-06T18:50Z, gen 4)
+
+- **18:48 UTC wake, 6 Dec:** cl-3 (Dinis there ~18:35 to 18:37 UTC) started cl-3.social gen 1 (session_01Kw9UwDvgZzTYJHaTSd9Qpc; Buffer publishing, home Site__Agent__Social; licensed for drafting only until Counsel reviews, 7160bdb) and recycled instagram.c to gen 2 (session_01Kw9UwB7YbTd4egUeGNpR1B). Context 432,315; gen 5 waits on Dinis.
 
 - **18:24 UTC, 6 Dec, Dinis here:** "which account has an active social agent that is able and knows how to post on Instagram and you tube". Answered from the maestro records (not checked live; other accounts' sessions are not visible from cl-4): b.social on account B (session_01Kw9UwF8CPq1t72KDUezjB7; posts through Buffer; ~780k context on 5 Dec, waiting on his yes for the film post); account B's Shorts went live on Instagram and YouTube 3 Dec; instagram.b (account B, not yet signing) and instagram.c (account C, know-how only); no YouTube-specific agent and none on cl-4.
 
