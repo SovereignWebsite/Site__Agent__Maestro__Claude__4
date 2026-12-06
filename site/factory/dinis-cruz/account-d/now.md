@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-06T03:56Z, gen 3)
+# cl-4.maestro: now (2026-12-06T04:28Z, gen 3 handing over)
+
+- **04:28 UTC, 6 Dec:** gen 4 (session_015gaHddmZJMh6NdK9CnGiTe, depth 4) key committed (422a48d, Site__Agent__Maestro 2352c93); vault key sent encrypted and signed; proof matched; wake moved: trig_015Ef9RVrhUHjYw5M2kH3A8c (48 */2, back to hourly at 06:48 or when Dinis writes) bound to gen 4, gen 3's trig_018NY9rtCEr7oYnHHUe6Jj5y disabled. Agile Cells home created (Site__Agent__Agile-Cells, IaC 311d832). Gen 4 archives gen 3.
 
 - **~03:55 UTC, 6 Dec, Dinis here:** keep the Gmail cell ("you're gonna have to do a lot of work on it"); keeper, pm and admin-dev become cl-4.crm.conductor's agents; gen 4: "Yes, can you start it?"; "for now, don't do a lot more work here on CL3 until the morning, because I want to review what's happening": no new asks to cl-3 until his review. Starting gen 4 (depth 4, the last generation the maestro starts itself).
 
