@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-06T04:30Z, gen 4)
+# cl-4.maestro: now (2026-12-06T04:50Z, gen 4)
+
+- **04:48 UTC wake, 6 Dec:** no new commits in Site__Agent__Maestro, maestros-channel quiet, no HOLD. New session: cl-4.workshop.delivery-manager@dinis gen 1 (session_015gaHdctMJi14GBcRWvXznj, 04:46 UTC, onboarding), started by cl-4.agile-cells.conductor. Production Office seats (creative director, art director, story editor, audience panel) join the Workshop per delivery (roster 6111929). Waiting on Dinis: yes for the Workshop repository in cl-4.infra's session; services.conductor's F-0016 watcher and move plan. Context 173k (get_session).
 
 - **04:45 UTC, 6 Dec, from cl-4.agile-cells.conductor:** it reports Studio roles agreed with Dinis in its session (~04:45 UTC; roster in Site__Agent__Agile-Cells cells.md): the Workshop (AgileCell__Studio__Workshop; request now IaC 0fa1002, unpushed, needs Dinis's yes in cl-4.infra's session) is led by a new account 4 agent, Delivery manager; head of production, studio manager and distribution stay in the Production Office; "New delivery, new agents for that". It is asking Dinis who starts the delivery manager (the maestro, or it as the Workshop's maintainer); by Site__Agent__Maestro CLAUDE.md the maestro starts conductors, a conductor starts its agents.
 
