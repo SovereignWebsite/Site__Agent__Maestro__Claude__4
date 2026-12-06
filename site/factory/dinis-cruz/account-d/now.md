@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-06T03:46Z, gen 3)
+# cl-4.maestro: now (2026-12-06T03:51Z, gen 3)
+
+- **03:49 UTC, 6 Dec, Dinis here:** yes to a conductor for Agile Cells ("that should be agile cells, not just cells"). Started cl-4.agile-cells.conductor@dinis gen 1 (session_015gaHdc7tcCqhg5Szo6FmBp, home Site__Agent__Conductor, area cl-4/agile-cells/): creates cell repositories through cl-4.infra, keeps the roster (cells.md may move to it), winds cells down; first job a roster and stale-items state. Also asked cl-4.crm.design-agencies to rotate a test-vault read key cl-3 saw in a transcript (T-002 note, 82b0a57).
 
 - **03:44 UTC, 6 Dec:** get_session shows context_usage 531,146 tokens, well past the 375k line; my own estimates ("~335k") were wrong because I did not read get_session at each wake. ♻️ set; gen 4 (depth 4, last self-started) waits on Dinis's word. Lesson: read external_metadata.context_usage.used_tokens every turn, never estimate. Titles: no setting-up marker, 🟣 says onboarding (Dinis, ~03:45 UTC).
 
