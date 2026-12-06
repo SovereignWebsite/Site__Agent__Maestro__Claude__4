@@ -23,8 +23,8 @@
     }
   },
   "state": "active",
-  "wake": "every 2 hours at :48 UTC overnight (trig_015Ef9RVrhUHjYw5M2kH3A8c, 48 */2 * * *, bound to gen 4 from 04:48 UTC 6 Dec; Dinis ~04:25 UTC: not real-time mode, 'continue slowly until I'm back online'); back to hourly at 06:48 UTC or when Dinis writes. Gen 3's trig_018NY9rtCEr7oYnHHUe6Jj5y disabled. The only scheduled wake on account 4",
-  "context_tokens": 0,
+  "wake": "hourly at :48 UTC (trig_015Ef9RVrhUHjYw5M2kH3A8c, 48 * * * *, bound to gen 4; back to hourly at 06:48 UTC 6 Dec). Gen 3's trig_018NY9rtCEr7oYnHHUe6Jj5y disabled. The only scheduled wake on account 4",
+  "context_tokens": 336762,
   "waiting_on": [
     {
       "what": "home-repository access for account D's agents (add_repo refused in their sessions)",
@@ -62,7 +62,7 @@
     "vault": "maestros-channel (yk8ih8v1); push with SG_SEND_ACCESS_KEY env var",
     "account_vault": "cl4-maestro-vault (rwi3w8mf): every vault key account 4 holds; its key held outside any repository; hand-over proof by sha256 challenge"
   },
-  "updated": "2026-12-06T04:30Z",
+  "updated": "2026-12-06T14:52Z",
   "previous_session": "https://claude.ai/code/session_015gaHdbLS9JYUiK8ihyRkNi (gen 3, handed over at ~587k tokens at Dinis's word 'Gen 4. Yes, can you start it?', 6 Dec ~03:55 UTC)",
   "focus": "specific SovereignWebsite work: CRM, AWS and Gmail (Dinis, 3 Dec)",
   "repositories": [
@@ -70,7 +70,7 @@
     "SovereignWebsite/Site__Agent__Maestro (main maestro repository; account 4 is a main account)"
   ],
   "cells": "cells.md",
-  "last_wake": "2026-12-06T04:30Z: gen 4 took over from gen 3 (key 422a48d, vault proof matched, handover-check rotated, wake moved)",
+  "last_wake": "2026-12-06T14:48Z: four delivery moves done; services.conductor gen 2 started 14:21; restart.md for gen 5 written (gen 5 is Dinis's to start)",
   "generation": 4,
   "session_depth": "4 (lineage limit 8; Dinis, 5 Dec ~18:55 UTC: stay within 4, so gen 5 is started by Dinis)"
 }
