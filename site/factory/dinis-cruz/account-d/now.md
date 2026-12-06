@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-06T16:50Z, gen 4)
+# cl-4.maestro: now (2026-12-06T17:50Z, gen 4)
+
+- **17:46 UTC, 6 Dec:** services.conductor gen 2 relays Dinis (~17:45 UTC, its session): Factory and deliveries as his calling card (calling-card.md, fb8e370); cross-account reviewers is the maestro's part (his words in restart.md). Instagram/YouTube owner: none on account 4; named instagram.b and instagram.c from the records; Dinis to choose. Still past 375k; gen 5 waits on Dinis.
 
 - **16:48 UTC wake, 6 Dec:** nothing new in Site__Agent__Maestro or maestros-channel; no Suno answers yet. My context 386,717 (get_session), past the 375k maestro line: title 🟡 🙋 ♻️; gen 5 needs Dinis to start it (depth limit 4), from restart.md. Until then I keep wakes to one line.
 
