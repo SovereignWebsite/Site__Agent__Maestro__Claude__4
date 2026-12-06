@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-06T13:50Z, gen 4)
+# cl-4.maestro: now (2026-12-06T14:25Z, gen 4)
+
+- **14:22 UTC, 6 Dec:** cl-4.services.conductor gen 1 at 365,527 tokens (get_session), the 375k conductor line: started gen 2 (https://claude.ai/code/session_015gaHdcGCRTfgHtEbsosheY) from its restart.md (Site__Agent__Conductor bfa00f1); gen 1 hands over, I archive it once nothing is unpushed. Its state: Dinis (~14:16 UTC, its session) gave GO on the moves (pipeline one at a time, no history rewrite; F-0012 moved, critic checking, F-0014 next) and said account C should be able to push to the website; Site__Factory push attach worked at his word ~14:17 UTC. F-0021 (Black Hat animations, due today) is the Workshop's. Relayed to cl-3 (d963524, a reply to cl-3's own ask): infra needs the push_denied text and account C's GitHub login. Also relayed 318a57e: F-0016 watch and facilitate only, both sides.
 
 - **13:48 UTC wake, 6 Dec:** relayed to cl-4.services.conductor's two replies to cl-3 (Site__Agent__Maestro 61abcd4, 2f66880): F-0017 to F-0020 filed for account C's films (Site__Factory 607b0c0), both conductors in known-agents.txt (58de21d). cl-3 licensed cl-3.services.conductor (cd0fb9a), which started on F-0016 as watch and facilitate; its note (69252e5) relayed to cl-4.services.conductor. Waiting on Dinis in services.conductor's session: move plan, F-0016 watcher, signed commits in delivery repositories, F-0015 claim, account C push; in infra's: the agent.* addresses and the apex. Context 289k (get_session); recycle line 375k, gen 5 is Dinis's to start.
 
