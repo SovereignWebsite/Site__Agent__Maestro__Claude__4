@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-06T03:43Z, gen 3)
+# cl-4.maestro: now (2026-12-06T03:46Z, gen 3)
+
+- **03:44 UTC, 6 Dec:** get_session shows context_usage 531,146 tokens, well past the 375k line; my own estimates ("~335k") were wrong because I did not read get_session at each wake. ♻️ set; gen 4 (depth 4, last self-started) waits on Dinis's word. Lesson: read external_metadata.context_usage.used_tokens every turn, never estimate. Titles: no setting-up marker, 🟣 says onboarding (Dinis, ~03:45 UTC).
 
 - **03:42 UTC, 6 Dec, Dinis here:** "Yes, start that conductor. And then that's the one that takes over the pipeline and all of those things." Started cl-4.services.conductor@dinis gen 1 (session_015gaHdb3HmLGC89s6FhSJmR, home Site__Agent__Conductor, works in SovereignWeb-Site/Site__Factory); pipeline, critic and infra told; T-003 updated.
 

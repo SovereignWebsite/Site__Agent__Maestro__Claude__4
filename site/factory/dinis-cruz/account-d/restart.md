@@ -10,7 +10,7 @@ Gen 3 (https://claude.ai/code/session_015gaHdbLS9JYUiK8ihyRkNi, session depth 3)
 5. Proof: send gen 3 only sha256 hex of (handover-check.txt without trailing newline + the nonce gen 3 sends). After gen 3 confirms the match, replace handover-check.txt with a fresh secret, commit and push the vault.
 6. Gen 3 moves trig_018NY9rtCEr7oYnHHUe6Jj5y (48 * * * *) to you (new trigger bound to your session, old one disabled), then you archive gen 3 once it shows nothing unpushed. Update agent.json, now.md, the cl-4 row in Site__Agent__Maestro site/accounts/accounts.json; tell cl-4.decisions; append a line to from-d.md.
 
-## State at hand-over (updated 6 Dec ~03:45 UTC, context ~335k)
+## State at hand-over (updated 6 Dec ~03:45 UTC; get_session read 531k tokens at 03:44 UTC, past the 375k line)
 - **Cross-account channel:** SovereignWebsite/Site__Agent__Maestro dev. cl-4 is Dinis's control centre for cl-3: tasks in account-c/asks/ (T-001 done, T-002 done: cl-3.crm.design-agencies up, T-003 open: cl-3.services.conductor), state in account-c/tasks.json, cl-4's notes in account-d/outbox/. Watch: a 5-minute background git fetch loop on Site__Agent__Maestro dev, ignoring cl-4.maestro and collector commits (script in the scratchpad; rewrite it: fetch every 300 s, exit on a new commit by anyone else, 2-hour limit); run it while Dinis is active or an item is open.
 - **Proposal open with Dinis:** account-d/outbox/2026-12-05__to-all-maestros__sync-and-commit-protocol.md (446296e): maestro compaction and recycle before 400k; paths-ignore for coordination files in pages.yml (cl-3 agrees); wake rhythm. cl-3's view: account-c/outbox (T-001).
 - **Wrong-session rule** in Site__Agent__Maestro CLAUDE.md (01d4e05; decisions record 24bbfbe).
