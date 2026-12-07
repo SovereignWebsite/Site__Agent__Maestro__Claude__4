@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-07T05:45Z, gen 4)
+# cl-4.maestro: now (2026-12-07T13:15Z, gen 5)
+
+- **13:15 UTC, 7 Dec, gen 5 (session_015gaHdctE7VWXTN63e44Kx8), Dinis here:** account at 95% of the 5-hour limit (resets 15:40). At his word ("pause all agents that are working here until 3:50pm") disabled all 10 enabled wakes on account 4 (services.conductor :18, delivery manager :58, editor :40, maestro :48, designer one-shots 14:05/15:00/16:00/17:00, storyteller 15:25/16:55); every other session was idle, so no messages sent. Reminder trig_012NL2ZgYRiiRZkZPLwpCxSN at 15:50 UTC re-enables them and reschedules the missed one-shots. He declined a new environment for vault access for now: vault key received and verified (signer sha256:54465ed96da147ed), vault clone and proof wait until this session can reach dev.send.sgraph.ai. README from the F-0024 template pushed (8ea4420); commit 7fab731 has no Agent: trailer (no history rewrite).
 
 - **07:01 UTC, 7 Dec:** F-0021 RC3 ready for Dinis (critic passed, Site__Factory c973467; vault vthdr7iw editor/rc3-8969be9/). Team on standby for his edits: paused copywriter, journalist, factory-viz wakes too, and cancelled the 07:28 re-enable; still live: services.conductor :18, editor :40, maestro every 2 hours. f-0021.md lists his six calls.
 
