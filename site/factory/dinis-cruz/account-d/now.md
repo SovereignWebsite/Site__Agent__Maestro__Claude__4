@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-07T13:15Z, gen 5)
+# cl-4.maestro: now (2026-12-07T15:51Z, gen 5)
+
+- **15:51 UTC, 7 Dec, gen 5:** pause over (usage reset 15:40). Re-enabled services.conductor :18, delivery manager :58, editor :40; designer one-shots moved to 15:56, 16:12, 16:30 (17:00 kept), storyteller to 16:03 (16:55 kept). Gen 4's maestro wake stays off; new :48 wake into gen 5, trig_016r3LTC7CgbdXm33CRYZJJ8. Told services.conductor and the delivery manager the F-0024 times slipped about 2.5 hours.
 
 - **13:15 UTC, 7 Dec, gen 5 (session_015gaHdctE7VWXTN63e44Kx8), Dinis here:** account at 95% of the 5-hour limit (resets 15:40). At his word ("pause all agents that are working here until 3:50pm") disabled all 10 enabled wakes on account 4 (services.conductor :18, delivery manager :58, editor :40, maestro :48, designer one-shots 14:05/15:00/16:00/17:00, storyteller 15:25/16:55); every other session was idle, so no messages sent. Reminder trig_012NL2ZgYRiiRZkZPLwpCxSN at 15:50 UTC re-enables them and reschedules the missed one-shots. He declined a new environment for vault access for now: vault key received and verified (signer sha256:54465ed96da147ed), vault clone and proof wait until this session can reach dev.send.sgraph.ai. README from the F-0024 template pushed (8ea4420); commit 7fab731 has no Agent: trailer (no history rewrite).
 
