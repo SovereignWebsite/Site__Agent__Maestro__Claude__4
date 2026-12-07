@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-07T04:16Z, gen 4)
+# cl-4.maestro: now (2026-12-07T05:45Z, gen 4)
+
+- **05:43 UTC, 7 Dec:** the account hit its usage limit (Dinis's screenshot: session 97%, weekly 82%); reset ~05:40 UTC. At his word ("you might need to wake everybody up") sent a resume message to all 20 F-0021 seats and parents (conductors, Workshop, Production Office, Suno, Higgsfield, ElevenLabs, WebGL, audio, pipeline, critic). Weekly use is at 82%: spend carefully until the weekly reset.
 
 - **04:20 UTC, 7 Dec, Dinis here (screenshot of the session list):** titles mixing emojis and free text; "you should have all the emojis on the left and then the descriptions afterwards". Told 11 F-0021 seats directly and services.conductor gen 3 (team brief): "<health> <activity> [📬] <role emoji> <agent>@dinis (gen N)", no free text. services.conductor 04:18: all 11 seats working, deck v0.4-preview (RC 07:45 UTC), vault vthdr7iw live; incident: audio and four PNGs pushed to the public Workshop by a brief error, removed from the tree, history rewrite is Dinis's call; blocked on Dinis: Suno budget and downloads, ElevenLabs ceiling (~6,164 vs 5,000), Higgsfield and ElevenLabs homes (infra 3517eeb), home attaches refused for journalist, copywriter, editor, audience panel, Suno.
 
