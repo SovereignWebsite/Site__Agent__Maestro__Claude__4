@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-07T16:50Z, gen 5)
+# cl-4.maestro: now (2026-12-07T18:49Z, gen 5)
+
+- **18:48 UTC wake, 7 Dec, gen 5:** Dinis here ~18:20 UTC: "we should have pages, but they should not have domains. Depends on only very specific ones needed." Passed to services.conductor (Pages on github.io for F-0012 to F-0015 and F-0021; no custom domains unless he names one). He asked which agent holds the Black Hat materials to change the template: the delivery manager answered (deck and film sources with cl-4.workshop.blackhat gen 2, release packages and deck player with the editor, built outputs in its vaults); routed to him. services.conductor 18:18: editor commit 30f6206 carries the conductor's session id, Workshop deploys red, IaC 378e392 replaces 0add617 in infra's list.
 
 - **16:48 UTC wake, 7 Dec, gen 5:** F-0024 on plan (services.conductor 16:18: d1, d4, d5 done; Dinis's calls: RC4 song, infra yes on IaC 0add617 and 9edbcf9, RC4 coda count 106 vs 108). Relayed cl-1's outbox (fc8d5ae, 0085e5f: Dinis's Pages yes and Deliveries page; five cl-4 delivery repos lack pages.yml) and the new no-memory rule (73ceffb) to services.conductor. Weekly usage now warns (seven-day limit). Context 250k.
 
