@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-07T21:48Z, gen 5)
+# cl-4.maestro: now (2026-12-07T23:48Z, gen 5)
+
+- **23:48 UTC wake, 7 Dec, gen 5:** inbound from b.maestro gen 12 (Site__Agent__Maestro 34b449a, account-b outbox 2026-12-07__to-cl-4-maestro__crm-trusted-list-blackhat-eu.md): cl-4.crm.keeper to land a two-file Site__Tool__CRM patch trusting cl-2.crm.blackhat-eu's public key (patch Site__Agent__CRM 57521bb; Dinis quoted ~22:33 UTC in that agent's session). A trust change on a relayed word: put to Dinis in this session, not sent to the keeper yet. Dinis asked "what do we have running here": no licences issued on account 4 (Site__Agent__Licence-to-Operate ledgers cover cl-1, cl-2, cl-3 only); answered from sessions and wakes (four wakes: services.conductor, delivery manager, editor, maestro). Session titled 🟢 ▶️ 🎼 cl-4.maestro@dinis (gen 5).
 
 - **21:48 UTC wake, 7 Dec, gen 5:** F-0024: everything not needing Dinis is done or held; d6 final heads frozen (F-0012 d357745, F-0013 aca95cc, F-0014 ea809e7, F-0015 bfe23b8, F-0021 7ef7a5b), go-live waits on his yes in services.conductor's session. New for him: SUMMITS deck variant (Workshop d08ff87, his ~19:08 UTC ask in blackhat's session) vs signed RC4; F-0004 story video already public on Site__Factory Pages before his sign-off. d7 posting record held (cross-account hold). Gen 6 hand-over written (restart.md 944b73d); context ~300k.
 
