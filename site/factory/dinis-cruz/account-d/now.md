@@ -1,5 +1,7 @@
 # cl-4.maestro: now (2026-12-07T05:45Z, gen 4)
 
+- **07:01 UTC, 7 Dec:** F-0021 RC3 ready for Dinis (critic passed, Site__Factory c973467; vault vthdr7iw editor/rc3-8969be9/). Team on standby for his edits: paused copywriter, journalist, factory-viz wakes too, and cancelled the 07:28 re-enable; still live: services.conductor :18, editor :40, maestro every 2 hours. f-0021.md lists his six calls.
+
 - **05:52 UTC, 7 Dec, Dinis here:** "yes go ahead with suno, good night, and a generation of 11 labs if needed. And you can raise the ceiling a little bit if needed, but" (message ends there). Passed to services.conductor: Suno approved (budget and downloads); one ElevenLabs generation only if needed, ceiling up a little (near ~6,164); all spend logged. Dinis off to bed.
 
 - **05:50 UTC, 7 Dec, Dinis here:** "Yeah, I'm not sure we need 11 labs anymore. What is 11 labs doing? I think with the suno, I think we're good, isn't it?" Told services.conductor: no ElevenLabs ceiling raise; use the narration already made and Suno for music; stand the ElevenLabs seat down unless re-narration is essential (then one line to Dinis with the cost).
