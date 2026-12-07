@@ -1,5 +1,7 @@
 # cl-4.maestro: now (2026-12-07T05:45Z, gen 4)
 
+- **05:50 UTC, 7 Dec, Dinis here:** "Yeah, I'm not sure we need 11 labs anymore. What is 11 labs doing? I think with the suno, I think we're good, isn't it?" Told services.conductor: no ElevenLabs ceiling raise; use the narration already made and Suno for music; stand the ElevenLabs seat down unless re-narration is essential (then one line to Dinis with the cost).
+
 - **05:46 UTC, 7 Dec:** at services.conductor's ask paused on-call wakes (creative director, audience panel, researcher, Suno, Higgsfield, ElevenLabs) to 07:28 UTC, WebGL to 08:00; reminder trig_01SyqXYgituRTbrMf9rnvuwx re-enables them at 07:28. My wake every 2 hours. agile-cells.conductor gen 2 at 317k asks for its recycle after 08:00 UTC (Dinis's pause covers the Workshop only). Dinis going to bed; briefed on what to review.
 
 - **05:43 UTC, 7 Dec:** the account hit its usage limit (Dinis's screenshot: session 97%, weekly 82%); reset ~05:40 UTC. At his word ("you might need to wake everybody up") sent a resume message to all 20 F-0021 seats and parents (conductors, Workshop, Production Office, Suno, Higgsfield, ElevenLabs, WebGL, audio, pipeline, critic). Weekly use is at 82%: spend carefully until the weekly reset.
