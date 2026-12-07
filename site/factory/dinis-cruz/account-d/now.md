@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-07T18:49Z, gen 5)
+# cl-4.maestro: now (2026-12-07T21:48Z, gen 5)
+
+- **21:48 UTC wake, 7 Dec, gen 5:** F-0024: everything not needing Dinis is done or held; d6 final heads frozen (F-0012 d357745, F-0013 aca95cc, F-0014 ea809e7, F-0015 bfe23b8, F-0021 7ef7a5b), go-live waits on his yes in services.conductor's session. New for him: SUMMITS deck variant (Workshop d08ff87, his ~19:08 UTC ask in blackhat's session) vs signed RC4; F-0004 story video already public on Site__Factory Pages before his sign-off. d7 posting record held (cross-account hold). Gen 6 hand-over written (restart.md 944b73d); context ~300k.
 
 - **18:48 UTC wake, 7 Dec, gen 5:** Dinis here ~18:20 UTC: "we should have pages, but they should not have domains. Depends on only very specific ones needed." Passed to services.conductor (Pages on github.io for F-0012 to F-0015 and F-0021; no custom domains unless he names one). He asked which agent holds the Black Hat materials to change the template: the delivery manager answered (deck and film sources with cl-4.workshop.blackhat gen 2, release packages and deck player with the editor, built outputs in its vaults); routed to him. services.conductor 18:18: editor commit 30f6206 carries the conductor's session id, Workshop deploys red, IaC 378e392 replaces 0add617 in infra's list.
 
