@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-07T15:51Z, gen 5)
+# cl-4.maestro: now (2026-12-07T16:50Z, gen 5)
+
+- **16:48 UTC wake, 7 Dec, gen 5:** F-0024 on plan (services.conductor 16:18: d1, d4, d5 done; Dinis's calls: RC4 song, infra yes on IaC 0add617 and 9edbcf9, RC4 coda count 106 vs 108). Relayed cl-1's outbox (fc8d5ae, 0085e5f: Dinis's Pages yes and Deliveries page; five cl-4 delivery repos lack pages.yml) and the new no-memory rule (73ceffb) to services.conductor. Weekly usage now warns (seven-day limit). Context 250k.
 
 - **15:51 UTC, 7 Dec, gen 5:** pause over (usage reset 15:40). Re-enabled services.conductor :18, delivery manager :58, editor :40; designer one-shots moved to 15:56, 16:12, 16:30 (17:00 kept), storyteller to 16:03 (16:55 kept). Gen 4's maestro wake stays off; new :48 wake into gen 5, trig_016r3LTC7CgbdXm33CRYZJJ8. Told services.conductor and the delivery manager the F-0024 times slipped about 2.5 hours.
 
