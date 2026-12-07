@@ -1,5 +1,7 @@
 # cl-4.maestro: now (2026-12-06T18:50Z, gen 4)
 
+- **03:27 UTC, 7 Dec, Dinis here:** asked whether Higgsfield and Suno are enabled and wired on account 4 for agents and cells. Checked: no Higgsfield or Suno connector in the org's connector list (ElevenLabs and Zapier are installed but not enabled in sessions); environment Full access holds only OPENROUTER_API_KEY and SG_SEND_ACCESS_KEY (names only); no Suno or Higgsfield agent on account 4. Those agents live on account 8 (cl-8.suno, cl-8.higgsfield) and account B (suno.b); cl-3 runs a shared Suno queue (Site__Agent__Suno site/queue/). Infra applied account C push (IaC 68f1a29, relayed 9815ac6); F-0021 repository exists.
+
 - **03:12 UTC, 7 Dec, Dinis here:** asked what the Factory has on the Black Hat videos. Answered from Site__Factory dev (428fa9d): F-0021 Black Hat presentation animations, phase 1 Asked, due 6 Dec, owner AgileCell__Studio__Workshop; scope drafted (requests/F-0021/scope.md); no clips made; the delivery manager waits on his word to start makers for F-0021 to F-0023; the delivery repository (IaC 7fcd5ea) waits on his yes in cl-4.infra's session.
 
 - **18:48 UTC wake, 6 Dec:** cl-3 (Dinis there ~18:35 to 18:37 UTC) started cl-3.social gen 1 (session_01Kw9UwDvgZzTYJHaTSd9Qpc; Buffer publishing, home Site__Agent__Social; licensed for drafting only until Counsel reviews, 7160bdb) and recycled instagram.c to gen 2 (session_01Kw9UwB7YbTd4egUeGNpR1B). Context 432,315; gen 5 waits on Dinis.
