@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-07T04:12Z, gen 4)
+# cl-4.maestro: now (2026-12-07T04:16Z, gen 4)
+
+- **04:15 UTC, 7 Dec, Dinis here:** "Just for reference, I think when you have agents that are working in quite fast coordination, especially now, let Claude do its thing. So let's don't keep recycling them for now, because I think it's not working still 100%, especially when at this speed. No, again, only a couple, but especially the workshop, let it continue." Recycles paused for agents in fast coordination (the Workshop above all; at most a couple elsewhere); Claude's own compaction allowed. Sent verbatim to services.conductor gen 3, the delivery manager and agile-cells.conductor. cl-4.webgl started (session_015gaHddhGL7qv4Tav26jksy), hourly wake :20 set. Audience panel's home attach needs Dinis in its session.
 
 - **04:14 UTC, 7 Dec:** Dinis cleared the blockers in the team's sessions (audio quotes approved; infra homes created: Site__Agent__WebGL ad9d162, Researcher, Copywriter, Journalist, Editor). services.conductor gen 3 asked to start cl-4.webgl now (one only). F-0021 vault key (vthdr7iw) received from the delivery manager, signer verified, stored in cl4-maestro-vault keys/f0021-black-hat.json.
 
