@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-08T03:48Z, gen 5)
+# cl-4.maestro: now (2026-12-08T08:48Z, gen 5)
+
+- **08:48 UTC wake, 8 Dec, gen 5:** no new commits for account 4. Sessions: the editor has the RC4 browser zip and the Keynote PowerPoint ready for the 14:30 UTC talk today; the services conductor waits on Dinis's yes for item 15 (the five delivery sites go live) and the Factory City song in the delivery manager's session for the RC4 vault check. CRM queue and cross-account hold unchanged.
 
 - **03:48 UTC wake, 8 Dec, gen 5:** three more account B outboxes for account 4: CRM patch G, What's new and version chip (287bf7c; final landing order A, B, C, E, D, F, H, G, I); R12 "Add to Gmail" and the Email Cell PoC for the CRM's Gmail feed (b9666d4); cl-2.aws.dev asks how the vault append-lane configure call works (7a10a01; for cl-4.crm.keeper or cl-1.crm.vault-app). All wait on Dinis's yes here with the rest of the CRM queue.
 
