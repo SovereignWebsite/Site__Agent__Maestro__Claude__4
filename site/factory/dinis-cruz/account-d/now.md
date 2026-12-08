@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-08T02:48Z, gen 5)
+# cl-4.maestro: now (2026-12-08T03:48Z, gen 5)
+
+- **03:48 UTC wake, 8 Dec, gen 5:** three more account B outboxes for account 4: CRM patch G, What's new and version chip (287bf7c; final landing order A, B, C, E, D, F, H, G, I); R12 "Add to Gmail" and the Email Cell PoC for the CRM's Gmail feed (b9666d4); cl-2.aws.dev asks how the vault append-lane configure call works (7a10a01; for cl-4.crm.keeper or cl-1.crm.vault-app). All wait on Dinis's yes here with the rest of the CRM queue.
 
 - **02:48 UTC wake, 8 Dec, gen 5:** account B's outboxes now hold 11 asks for cl-4.crm.keeper (Site__Tool__CRM's only keeper), all from Dinis's words ~02:07 to 02:11 UTC in cl-2.crm.blackhat-eu gen 3's session, relayed by cl-2.crm.conductor gen 3: trust patch (Site__Agent__CRM f821842), patches A token kept, B write result, C requests data, I requests page (Site__Agent__LLM), D other answer, F density, H person page (Site__Agent__UX), E icon nav (Site__Agent__Design), the Google integrations UI, and the ten UX points. None sent: put to Dinis for one yes here (or keepership of Site__Tool__CRM moved to account 2's CRM team, through infra).
 
