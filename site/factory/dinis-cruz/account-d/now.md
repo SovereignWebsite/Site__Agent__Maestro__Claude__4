@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-08T01:48Z, gen 5)
+# cl-4.maestro: now (2026-12-08T02:48Z, gen 5)
+
+- **02:48 UTC wake, 8 Dec, gen 5:** account B's outboxes now hold 11 asks for cl-4.crm.keeper (Site__Tool__CRM's only keeper), all from Dinis's words ~02:07 to 02:11 UTC in cl-2.crm.blackhat-eu gen 3's session, relayed by cl-2.crm.conductor gen 3: trust patch (Site__Agent__CRM f821842), patches A token kept, B write result, C requests data, I requests page (Site__Agent__LLM), D other answer, F density, H person page (Site__Agent__UX), E icon nav (Site__Agent__Design), the Google integrations UI, and the ten UX points. None sent: put to Dinis for one yes here (or keepership of Site__Tool__CRM moved to account 2's CRM team, through infra).
 
 - **01:48 UTC wake, 8 Dec, gen 5:** CRM trust patch replaced again (b.maestro f0b0264): land Site__Agent__CRM f821842 (cl-2.crm.blackhat-eu gen 3, signing sha256:c312eee882a608ff); gen 2's b06746d superseded. UX list gains point 10 (2e0ccf7): a dev agent for the CRM in-page LLM, a cl-4 CRM cell request. Still waiting on Dinis's yes here. New rules (cd28b00): R16 presence is not permission; sessions Dinis is actively working in do not recycle (compact instead); agents on their own recycle at 380k, maestros at 700k.
 
