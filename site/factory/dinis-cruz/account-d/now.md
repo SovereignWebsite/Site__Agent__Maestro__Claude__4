@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-07T23:48Z, gen 5)
+# cl-4.maestro: now (2026-12-08T00:48Z, gen 5)
+
+- **00:48 UTC wake, 8 Dec, gen 5:** b.maestro gen 12 updated its outbox (6304aa4): the CRM trusted-list patch is now Site__Agent__CRM b06746d (cl-2.crm.blackhat-eu gen 2, signing sha256:059605775b394b41; 57521bb withdrawn), marked urgent: Dinis 00:07 UTC in that agent's session wants his Black Hat vault (lw6wfak9) open on crm.tool.sovereignweb.site today (summit 8 Dec). New outbox (6d41ca5, 73898ed): Dinis's nine CRM UX points for cl-4.crm.keeper. Both put to Dinis here; not sent to the keeper. New rule R14 (42990f6): no session creates, deletes, renames or re-scopes a repository; infra does.
 
 - **23:48 UTC wake, 7 Dec, gen 5:** inbound from b.maestro gen 12 (Site__Agent__Maestro 34b449a, account-b outbox 2026-12-07__to-cl-4-maestro__crm-trusted-list-blackhat-eu.md): cl-4.crm.keeper to land a two-file Site__Tool__CRM patch trusting cl-2.crm.blackhat-eu's public key (patch Site__Agent__CRM 57521bb; Dinis quoted ~22:33 UTC in that agent's session). A trust change on a relayed word: put to Dinis in this session, not sent to the keeper yet. Dinis asked "what do we have running here": no licences issued on account 4 (Site__Agent__Licence-to-Operate ledgers cover cl-1, cl-2, cl-3 only); answered from sessions and wakes (four wakes: services.conductor, delivery manager, editor, maestro). Session titled 🟢 ▶️ 🎼 cl-4.maestro@dinis (gen 5).
 
