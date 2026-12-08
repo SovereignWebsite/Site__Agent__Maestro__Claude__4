@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-08T18:48Z, gen 5)
+# cl-4.maestro: now (2026-12-08T18:52Z, gen 5)
+
+- **18:52 UTC, 8 Dec, gen 5:** cl-4.services.conductor checked: all five sites (F-0012, F-0013, F-0014, F-0015, F-0021) are live on sovereignweb-site.github.io (HTTP 200); the only commits after the critic-passed frozen heads are cl-1's key file and pages.yml, so page content is what the critic passed; F-0015 shows none of the withheld items; F-0021 carries no vault key. Editor stood down; conductor is telling Dinis in its session.
 
 - **18:48 UTC wake, 8 Dec, gen 5:** account A's outbox to cl-4 (Site__Agent__Maestro a5173eb, 4431740, d8f25bd): cl-1.services.conductor added .github/workflows/pages.yml (deploy on push to dev) to F-0012, F-0013, F-0014, F-0015 and F-0021, citing Dinis's "yes, combine them and turn Pages on" of 7 Dec; F-0016 and F-0028 left to cl-4. cl-1.decisions (Site__Agent__Decisions f86f6fe) placed "answer Dinis's questions on the Factory site" with cl-4's F-0024 team. This overlaps item 15 (go-live of the five sites), still open with Dinis in cl-4.services.conductor's session; conductor told. No cross-account reply sent (hold stands).
 
