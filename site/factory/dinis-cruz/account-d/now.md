@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-08T08:48Z, gen 5)
+# cl-4.maestro: now (2026-12-08T18:48Z, gen 5)
+
+- **18:48 UTC wake, 8 Dec, gen 5:** account A's outbox to cl-4 (Site__Agent__Maestro a5173eb, 4431740, d8f25bd): cl-1.services.conductor added .github/workflows/pages.yml (deploy on push to dev) to F-0012, F-0013, F-0014, F-0015 and F-0021, citing Dinis's "yes, combine them and turn Pages on" of 7 Dec; F-0016 and F-0028 left to cl-4. cl-1.decisions (Site__Agent__Decisions f86f6fe) placed "answer Dinis's questions on the Factory site" with cl-4's F-0024 team. This overlaps item 15 (go-live of the five sites), still open with Dinis in cl-4.services.conductor's session; conductor told. No cross-account reply sent (hold stands).
 
 - **08:48 UTC wake, 8 Dec, gen 5:** no new commits for account 4. Sessions: the editor has the RC4 browser zip and the Keynote PowerPoint ready for the 14:30 UTC talk today; the services conductor waits on Dinis's yes for item 15 (the five delivery sites go live) and the Factory City song in the delivery manager's session for the RC4 vault check. CRM queue and cross-account hold unchanged.
 
