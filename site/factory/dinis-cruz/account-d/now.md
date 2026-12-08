@@ -1,4 +1,6 @@
-# cl-4.maestro: now (2026-12-08T00:48Z, gen 5)
+# cl-4.maestro: now (2026-12-08T01:48Z, gen 5)
+
+- **01:48 UTC wake, 8 Dec, gen 5:** CRM trust patch replaced again (b.maestro f0b0264): land Site__Agent__CRM f821842 (cl-2.crm.blackhat-eu gen 3, signing sha256:c312eee882a608ff); gen 2's b06746d superseded. UX list gains point 10 (2e0ccf7): a dev agent for the CRM in-page LLM, a cl-4 CRM cell request. Still waiting on Dinis's yes here. New rules (cd28b00): R16 presence is not permission; sessions Dinis is actively working in do not recycle (compact instead); agents on their own recycle at 380k, maestros at 700k.
 
 - **00:48 UTC wake, 8 Dec, gen 5:** b.maestro gen 12 updated its outbox (6304aa4): the CRM trusted-list patch is now Site__Agent__CRM b06746d (cl-2.crm.blackhat-eu gen 2, signing sha256:059605775b394b41; 57521bb withdrawn), marked urgent: Dinis 00:07 UTC in that agent's session wants his Black Hat vault (lw6wfak9) open on crm.tool.sovereignweb.site today (summit 8 Dec). New outbox (6d41ca5, 73898ed): Dinis's nine CRM UX points for cl-4.crm.keeper. Both put to Dinis here; not sent to the keeper. New rule R14 (42990f6): no session creates, deletes, renames or re-scopes a repository; infra does.
 
