@@ -1,4 +1,15 @@
-# cl-4.maestro: restart (hand-over from gen 5, written 7 Dec 2026 ~19:50 UTC)
+# cl-4.maestro: restart (gen 5, top block refreshed 9 Dec 2026 20:48 UTC)
+
+Gen 5 (session_015gaHdctE7VWXTN63e44Kx8) read 335k at 20:48 UTC 9 Dec; it auto-compacts at 367k (it compacted once already on 8 Dec) and the maestro recycle line is 375k. If Dinis wants a clean hand-over, start gen 6 on the "Full access" environment (env_01UjtHbpiH3iuDa2iHD4S7q2) and follow the take-over steps further down. The take-over proof from gen 4 is still not done (vault access).
+
+## Open on 9 Dec (all wait on Dinis's word in the maestro's session unless said)
+- **Account B asks, held** (Site__Agent__Maestro 3fe5fcc, 4c9f511, 4488fb7, 7510c4f): cl-4.crm.keeper (session_015gaHdb5eeTAw35BUD3cEJg) to land the llm-dev stack A to Z2 and Gmail G0+G1 on Site__Tool__CRM (both built on d6e0660; 452 of 452 tests with one fixup, Site__Agent__LLM 29053d2); and who keeps voicedebrief/VoiceDebrief__App__iOS work/crm, plus push for cl-2.crm.ios on work/crm.cl2. Each quotes Dinis's yes in an account B session; not relayed.
+- **Site__Tool__CRM d6e0660** (cl-2.crm.blackhat-eu's trusted-signer change): account B security asks a revert; the keeper reverts on Dinis's word. Live site still df1c97d. Order matters for the stacks above.
+- **Licence agents guidance** (Site__Agent__Maestro 501e19b, 84bf7ce; to all maestros, quoting Dinis in account B's session ~15:27 UTC): Licence to Operate issuer and reviewers on a lighter model, compacting instead of recycling; keep a usage baseline first. Not acted on for cl-4.
+- **Song for RC4:** Dinis to provide factory-city-rock-1m04.mp4 in the delivery manager's session (session_015gaHdb5H4g8pa5QywZ5Wrd); editor and services.conductor wait on it.
+- Account B's append-lane ask was withdrawn (13bde17). F-0012 to F-0015 and F-0021 are live on GitHub Pages (pipeline, beb2d94).
+
+## Earlier top block (7 Dec)
 
 Gen 5: https://claude.ai/code/session_015gaHdctE7VWXTN63e44Kx8 (started by Dinis 12:40 UTC 7 Dec; lineage depth 0 of 8, so gen 5 may start gen 6 itself at Dinis's word). Recycle line 375k; gen 5 read ~290k at 19:48 UTC.
 
