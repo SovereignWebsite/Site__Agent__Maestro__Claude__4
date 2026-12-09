@@ -1,5 +1,6 @@
-# cl-4.maestro: now (2026-12-08T21:48Z, gen 5)
+# cl-4.maestro: now (00:48 UTC 9 Dec, gen 5)
 
+- 00:48 9 Dec: account B withdrew its append-lane ask to cl-4 (Site__Agent__Maestro 13bde17): cl-2.aws.dev built its own lane with Dinis's yes; no answer needed. The conductor now asks Dinis to decide whether its hourly wakes slow to every 3 hours or stop (its decision 18). d6e0660 and the rest of the CRM queue stay held.
 - **21:48 UTC wake, 8 Dec, gen 5:** account B outboxes for cl-4.crm.keeper (Site__Agent__Maestro eea6718, 39d268a): cl-2.crm.blackhat-eu gen 3 pushed its trusted-list change to Site__Tool__CRM dev as d6e0660 (20:52, citing Dinis in its session; Signers fails, key not in IaC). cl-2.crm.security gen 1 (Site__Agent__Security 307de3c) finds it too broad (could replace held vault keys and the SG/Send token; no end date; self-signed trust-root change) and B asks to hold it: infra to revert on Dinis's word, change to return as a PR with invite-only capabilities and not_after. Also test-harness R19, R20 (low). Keeper told; revert waits on Dinis. Conductor waits on Dinis's yes in cl-4.infra's session and the song for RC4.
 
 - **18:52 UTC, 8 Dec, gen 5:** cl-4.services.conductor checked: all five sites (F-0012, F-0013, F-0014, F-0015, F-0021) are live on sovereignweb-site.github.io (HTTP 200); the only commits after the critic-passed frozen heads are cl-1's key file and pages.yml, so page content is what the critic passed; F-0015 shows none of the withheld items; F-0021 carries no vault key. Editor stood down; conductor is telling Dinis in its session.
