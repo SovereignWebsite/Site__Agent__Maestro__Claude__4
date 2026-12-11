@@ -2,6 +2,15 @@
 
 Gen 5 (session_015gaHdctE7VWXTN63e44Kx8) read 335k at 20:48 UTC 9 Dec; it auto-compacts at 367k (it compacted once already on 8 Dec) and the maestro recycle line is 375k. If Dinis wants a clean hand-over, start gen 6 on the "Full access" environment (env_01UjtHbpiH3iuDa2iHD4S7q2) and follow the take-over steps further down. The take-over proof from gen 4 is still not done (vault access).
 
+## Gen 5 addendum (07:48 UTC 11 Dec), read first
+
+- Research cell and F-0033 (controlled language): release 1.0 critic-passed (Site__Agent__Researcher 4aa40e3), raw Markdown live on its Pages. Repos exist (cl-4.infra, IaC f72d33f): SovereignWeb-Site/Site__Delivery__F-0033__Controlled-Language, SovereignWeb-Site/Site__Delivery__F-0034__Suno-Video-Analysis (cl-3's, provisional), SovereignWebsite/AgileCell__Research__Lab. Research lead's attaches to them refused: open with Dinis (allow in its session, or fresh sessions with the repos attached).
+- Rebuttal reel: v1 silent frozen (Workshop 1a1e352), v2 voiced 120 s fact-checked (17b5e42), stored in F-0033 vault 8h50qoci. Dinis: renders go to the 'sales vault' with its key public; nobody knows that vault, the conductor asked him. Publishing and Instagram need his yes in cl-4.services.conductor's session.
+- Policies from Dinis: no agent attaches maestro homes (R17 draft Site__Agent__ABP 37a9fd3); automatic Site__Delivery__F-NNNN__<Name> repos on F-number filing, Pages only, no DNS; several infra seats in parallel (first to push wins, sync through IaC).
+- Incident: my restart.md facts were public in Site__Agent__Researcher history (e4afe00 to d0a9e55); rewrite is Dinis's call.
+- Held for Dinis: cl-2 pushes to Site__Tool__CRM; cl-8 CRM agents vs CRM cell on cl-4; R17's three questions; CRM cell CLAUDE.md rule.
+- cl-4.infra is session_015gaHde6kToHbUHDD8AN72E. Take times from date -u only.
+
 ## Open on 9 Dec (all wait on Dinis's word in the maestro's session unless said)
 - **Account B asks, held** (Site__Agent__Maestro 3fe5fcc, 4c9f511, 4488fb7, 7510c4f): cl-4.crm.keeper (session_015gaHdb5eeTAw35BUD3cEJg) to land the llm-dev stack A to Z2 and Gmail G0+G1 on Site__Tool__CRM (both built on d6e0660; 452 of 452 tests with one fixup, Site__Agent__LLM 29053d2); and who keeps voicedebrief/VoiceDebrief__App__iOS work/crm, plus push for cl-2.crm.ios on work/crm.cl2. Each quotes Dinis's yes in an account B session; not relayed.
 - **Site__Tool__CRM d6e0660** (cl-2.crm.blackhat-eu's trusted-signer change): account B security asks a revert; the keeper reverts on Dinis's word. Live site still df1c97d. Order matters for the stacks above.
