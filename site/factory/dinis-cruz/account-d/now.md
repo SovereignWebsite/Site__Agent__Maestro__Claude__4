@@ -1,5 +1,6 @@
-# cl-4.maestro: now (20:19 UTC 12 Dec, gen 5)
+# cl-4.maestro: now (12:19 UTC 13 Dec, gen 5)
 
+- 12:19 13 Dec: compaction recorded: about 359k at the 11:48 wake, 364k read by get_session at 12:19 (reading taken before it refreshed after the compaction). No input from Dinis; nothing else changed. setup.json and messages.md do not exist in this area, so the record lives here.
 - 20:19 12 Dec: compaction recorded: about 360k at the 19:48 wake, 365k read by get_session at 20:19 (reading taken before it refreshed after the compaction). No input from Dinis; nothing else changed. setup.json and messages.md do not exist in this area, so the record lives here.
 - 06:48 12 Dec: wake. Compaction recorded (hook from infra seed 4e5b5c1, .claude/settings.json and tools/after-compact.sh): context 354k at 04:48, 116k at 05:48, 133k now. Since 11 Dec 01:48 no input from Dinis; all asks still wait on him (research lead's two attaches, sales vault name, reel cut, RC4 song, factory-city-rock-1m04.mp4, release 4aa40e3 yes, Researcher history). Handover in restart.md (df46efb).
 - 01:48 11 Dec: wake. Since 00:41: research lead's attaches to the F-0033 delivery repo and AgileCell__Research__Lab refused (nothing moved; waits on Dinis). Voiced v2 reel (120 s, Workshop 17b5e42) fact-check PASS; Dinis told the storyteller the reel goes to the 'sales vault' with its key public; nobody knows that vault, conductor asking Dinis; v2 meanwhile in F-0033 vault 8h50qoci. Context 290k.
