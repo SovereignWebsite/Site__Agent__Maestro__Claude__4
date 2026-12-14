@@ -1,5 +1,6 @@
-# cl-4.maestro: now (12:19 UTC 13 Dec, gen 5)
+# cl-4.maestro: now (05:19 UTC 14 Dec, gen 5)
 
+- 05:19 14 Dec: compaction recorded: about 361k at the 04:48 wake, 366k read by get_session at 05:19 (reading taken before it refreshed after the compaction). Conductor's 05:18 report (no change) answered. No input from Dinis; nothing else changed. Account 4's sessions last listed at 00:48 14 Dec; next list at the 05:48 wake.
 - 12:19 13 Dec: compaction recorded: about 359k at the 11:48 wake, 364k read by get_session at 12:19 (reading taken before it refreshed after the compaction). No input from Dinis; nothing else changed. setup.json and messages.md do not exist in this area, so the record lives here.
 - 20:19 12 Dec: compaction recorded: about 360k at the 19:48 wake, 365k read by get_session at 20:19 (reading taken before it refreshed after the compaction). No input from Dinis; nothing else changed. setup.json and messages.md do not exist in this area, so the record lives here.
 - 06:48 12 Dec: wake. Compaction recorded (hook from infra seed 4e5b5c1, .claude/settings.json and tools/after-compact.sh): context 354k at 04:48, 116k at 05:48, 133k now. Since 11 Dec 01:48 no input from Dinis; all asks still wait on him (research lead's two attaches, sales vault name, reel cut, RC4 song, factory-city-rock-1m04.mp4, release 4aa40e3 yes, Researcher history). Handover in restart.md (df46efb).
