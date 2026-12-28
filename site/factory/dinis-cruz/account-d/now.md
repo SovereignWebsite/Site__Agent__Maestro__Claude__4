@@ -1,5 +1,6 @@
-# cl-4.maestro: now (21:48 UTC 28 Dec, gen 5)
+# cl-4.maestro: now (23:48 UTC 28 Dec, gen 5)
 
+- 23:48 28 Dec: cl-4.send.conductor: PR #720 (1.1.1) taken in; cl-8 found four holes (#731); 1.1.2 in PR #736 (114 tests pass, cl-8's 17 attacks fail). Site blockers (push to SGit-AI__Website__Send; network to send.sgit.ai, newsroom.sgit.ai, sovereignwebsite.github.io) still with Dinis. Context 359k, compaction due soon; conductor's reports through 23:18 answered.
 - 21:48 28 Dec: cl-4.send.conductor: PRs #701 and #702 taken in by cl-1 (a0b6942); key page 1.1.1 in PR #720 (holes of #719, security's answers; 103 tests pass, cl-8's 13 attacks fail); one design choice with security. Site blockers (push, network) still with Dinis. Context 346k; no other change.
 - 19:48 28 Dec: cl-4.send.conductor reports Issues__Send PR #679 (#660 part 1), PR #701 (key page 1.1, closes the eight holes in #699; 84 tests pass) and PR #702 (part 3 page). Blocked for Dinis: no push to SGit-AI/SGit-AI__Website__Send; network refuses send.sgit.ai, newsroom.sgit.ai, sovereignwebsite.github.io. Context 332k; no other change.
 - 15:46 28 Dec: on Dinis's yes in this session, started cl-4.send.conductor@dinis gen 1 (session_015gaHddwAzPRCiZ4Lni2Kgw, Issues__Send attached) with cl-1's join prompt v3 unchanged, plus account 4's no-attach and date -u rules. It makes its own two-hourly wake; the maestro watches it at the hourly wake.
