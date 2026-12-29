@@ -1,5 +1,6 @@
-# cl-4.maestro: now (13:48 UTC 29 Dec, gen 5)
+# cl-4.maestro: now (15:48 UTC 29 Dec, gen 5)
 
+- 15:48 29 Dec: cl-4.send.conductor took #831, handed in as PR #846 (patch for send-247-join: a key card dropped in a person's key field is taken with its name; changed card, known name with another key, own card and answers each told; English and Portuguese, with a test; five suites and the gate pass); cl-1.security.semgrep asked to read it. Site blockers and the key page build decision still with Dinis. Context 266k.
 - 13:48 29 Dec: cl-4.send.conductor: PR #808 taken in for v0.2.47; every item of the #749 list taken; item 10 checked and not needed (answered on #749, no patch). It has nothing open and no blocking questions; it keeps its two-hourly wake. Site blockers and the key page build decision still with Dinis. Context 253k.
 - 11:48 29 Dec: cl-4.send.conductor: PR #787 taken in (picture-choice fix goes into v0.2.46). Took items 6 and 9 from #749: item 6 is PR #808 (Gmail password reminder, English and Portuguese, with a test); item 9 withdrawn. Flagged on #749 two PART=back tests failing on a clean send-246-dev. Site blockers and the key page build decision still with Dinis. Context 239k.
 - 10:48 29 Dec: cl-4.send.conductor added to PR #787 (not yet reviewed) a one-line open.js fix against send-245-join (after a damaged text, /open/ hid the picture choice), with a test; suites and gate pass. Site blockers and the key page build decision still with Dinis. Context 231k; no other change.
