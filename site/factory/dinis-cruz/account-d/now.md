@@ -1,5 +1,6 @@
-# cl-4.maestro: now (07:48 UTC 29 Dec, gen 5)
+# cl-4.maestro: now (10:48 UTC 29 Dec, gen 5)
 
+- 10:48 29 Dec: cl-4.send.conductor added to PR #787 (not yet reviewed) a one-line open.js fix against send-245-join (after a damaged text, /open/ hid the picture choice), with a test; suites and gate pass. Site blockers and the key page build decision still with Dinis. Context 231k; no other change.
 - 07:48 29 Dec: cl-4.send.conductor: 1.1.4 taken in (#774); security says the key page format rests; building it is Dinis's decision. Request #211 for account 4 in PR #787: six made-up personas (AI agents) used a local build of v0.2.44, all six reached their goal; worst issue: the picture and /open/ give two different end dates. Site blockers still with Dinis. Context 212k.
 - 05:48 29 Dec: cl-4.send.conductor: 1.1.3 taken in (#762); security found a card id could sit beside another person's signing key; 1.1.4 in PR #774 (131 tests pass, cl-8's 20 attacks still fail). Site blockers still with Dinis. Context 199k; no other change.
 - 03:48 29 Dec: cl-4.send.conductor: PRs #736 (1.1.2), #750 (READ_ORDER) and #751 (/use/ patch, #749 part 4) taken in; 1.1.3 in PR #762 (125 tests pass, cl-8's 20 attacks fail; security says the format rests after this). Site blockers still with Dinis. Account 4's sessions listed 01:48 (first 30): no new asks. Context 186k.
