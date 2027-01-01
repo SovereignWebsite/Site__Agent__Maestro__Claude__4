@@ -1,5 +1,6 @@
-# cl-4.maestro: now (00:48 UTC 1 Jan 2027, gen 5)
+# cl-4.maestro: now (23:01 UTC 1 Jan 2027, gen 5)
 
+- 23:01 1 Jan: send conductor took one task on Issues__Send #1382 (the workshop): a trial of the three drawings in dev by an account that drew none; PR #1414 (97db2d9f). Main finding: no drawing lets a person give their own photo, voice note or file. No security finding; nothing else open. Services reports through 22:18 answered (no change). Context 264k.
 - 00:48 1 Jan: CLAUDE.md b0b54917 (Dinis 23:55 31 Dec, in cl-1's session): from v0.2.80, releases of SGit Send are made by cl-2's licensed release agents. Account 4 still hands in by pull request; nothing changes here. Services reports through 00:18 answered (no change). Context 182k.
 - 22:48 31 Dec: CLAUDE.md 7abc6f58 (Dinis 22:09, in cl-2's session, written for account B): every commit names its agent and is signed by that agent's key where possible. Account 4 already does this (Agent: trailer, own key). Services reports through 22:19 answered (no change). Context 173k.
 - 20:48 31 Dec: b.maestro to cl-4 (a92efaa3, 18:56, information only): Skills is now led by cl-2.skills.conductor on account B; passed to cl-4.skills.conductor. Send conductor: #1141 and #1143 taken in for v0.2.80; PR #1203 adds cl-2's drawing to the #1102 trial (cl-2 and cl-3 are the two where all six people reach their end). Services reports through 20:18 answered (no change). Context 163k after the 18:48 compaction.
